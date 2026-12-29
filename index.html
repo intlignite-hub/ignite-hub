@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14283e"><meta name="description" content="Ignite Church Francistown — 40 days of prayer and fasting, 2 January to 10 February 2027.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
+<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v3.css">
+<script src="./app-v3.js" defer></script>
+</head>
+<body>
+<div class="app">
+<header class="masthead">
+  <div class="brand"><strong>IGNITE HUB</strong><span>CHURCH FRANCISTOWN</span></div>
+  <button id="theme" class="theme" type="button" aria-label="Switch to dark mode"><span aria-hidden="true">◐</span> <span id="themeText">Dark</span></button>
+</header>
+<main id="main" tabindex="-1">
+  <div id="loading" class="card plain">Preparing your journey…</div>
+  <section id="today" aria-labelledby="today-heading" hidden>
+    <div class="hero">
+      <p class="eyebrow">40 DAYS OF PRAYER &amp; FASTING<br>2 JAN – 10 FEB 2027</p>
+      <h1 id="today-heading">Manifestation of <span>Many Sons of Glory</span></h1>
+      <p class="hero-line">Hebrews 2:10</p>
+      <div class="hero-rule"></div>
+      <div class="hero-foot"><span>Igniting hearts, transforming lives.</span><span id="hero-status"></span></div>
+    </div>
+    <div id="preparation" hidden>
+      <section class="card countdown">
+        <p class="eyebrow accent">THE JOURNEY BEGINS</p>
+        <h2>Get ready for Day 1</h2>
+        <div class="count-grid" aria-label="Time until 2 January 2027 at midnight in Botswana">
+          <div><strong id="count-days">—</strong><span>Days</span></div><div><strong id="count-hours">—</strong><span>Hours</span></div><div><strong id="count-mins">—</strong><span>Minutes</span></div>
+        </div>
+        <p class="muted small">Saturday, 2 January · Botswana time</p>
+      </section>
+      <section class="card prep-card"><h2>Prepare your heart</h2><p>Choose a quiet time for Scripture and prayer. Bring your expectations before God, and choose a sustainable, safe way to participate.</p><ul class="checklist"><li>Set a daily reminder for prayer.</li><li>Keep a Bible and journal nearby.</li><li>Make space for fellowship and reflection.</li></ul><p class="safety">Fasting is personal. If you are pregnant, have a medical condition or take medication, consult your healthcare professional and adapt or choose a non-food fast.</p><button id="preview" class="primary" type="button">Preview Day 1 devotional</button></section>
+    </div>
+    <div id="daily" hidden>
+      <section class="card daily-card">
+        <div class="section-top"><span class="eyebrow accent" id="today-label">TODAY</span><span class="muted date" id="daily-date"></span></div>
+        <div class="day-control"><label for="day">Day</label><div class="select-shell"><select id="day" aria-label="Select a day"></select><span aria-hidden="true">⌄</span></div><button id="actual-day" type="button" class="text-button">Today</button></div>
+        <p id="daily-week" class="week-caption"></p><h2 id="daily-title" class="daily-title"></h2><div class="scripture"><span class="small-label">SCRIPTURE READING</span><strong id="daily-reading"></strong><button id="read" class="text-button" type="button">Read devotional</button></div>
+        <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="daily-note"></p></div>
+        <div class="points"><h3>Prayer points</h3><ol id="daily-points"></ol></div>
+        <label class="completion"><input type="checkbox" id="completed"><span><strong>Completed Day</strong><small>Mark this day as complete</small></span></label>
+      </section>
+    </div>
+    <section class="card progress-card"><div class="section-top"><h2>Your journey</h2><span class="muted small" id="progress-percent">0%</span></div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" aria-label="Days completed"><div id="progress-fill"></div></div><p id="progress-label">0 of 40 days completed</p><p class="muted small">Progress stays on this device.</p></section>
+    <section class="card roadmap"><h2>Explore the 40-day journey</h2><div id="week-list"></div></section>
+    <section class="church-photo"><img src="./ignite-church.webp" alt="A minister speaking at Ignite Church" loading="lazy" width="480" height="640"><div><h2>Ignite Church Francistown</h2><p>Join us as we seek God together.</p><button id="connect" class="secondary" type="button">Get connected</button></div></section>
+  </section>
+  <section id="devotional" aria-labelledby="dev-heading" hidden>
+    <div class="page-heading"><p class="eyebrow accent">DAILY REFLECTION</p><h1 id="dev-heading">Devotional</h1></div>
+    <div class="day-control devotional-control"><label for="dev-day">Choose a day</label><div class="select-shell"><select id="dev-day" aria-label="Select a devotional day"></select><span aria-hidden="true">⌄</span></div></div>
+    <article class="card reflection">
+      <div class="section-top"><span id="dev-kicker" class="eyebrow accent"></span><span id="dev-date" class="date muted"></span></div>
+      <p id="dev-week" class="week-caption"></p><h2 id="dev-title"></h2><p class="reference" id="dev-reading"></p>
+      <div class="reflection-body" id="dev-body"></div>
+      <div class="closing"><span class="small-label">CLOSING PRAYER</span><p id="dev-prayer"></p></div>
+      <div class="points"><h3>Prayer points</h3><ol id="dev-points"></ol></div>
+      <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="dev-note"></p></div>
+    </article>
+    
+    <div class="page-buttons"><button id="prev" type="button" class="secondary">Previous day</button><button id="next" type="button" class="primary">Next day</button></div>
+  </section>
+  <section id="kids" aria-labelledby="kids-heading" hidden>
+    <div class="kids-hero"><div><p class="eyebrow">40 DAYS WITH JESUS</p><h1 id="kids-heading">Ignite Kids</h1><p>Discover God's love, one day at a time.</p></div><div class="kids-art" aria-hidden="true"><span>✦</span><b>♡</b><i>✧</i></div></div>
+    <div class="day-control devotional-control"><label for="kids-day">Choose a day</label><div class="select-shell"><select id="kids-day"></select><span aria-hidden="true">⌄</span></div></div>
+    <article class="card kids-card"><div class="section-top"><span id="kids-kicker" class="eyebrow"></span><span id="kids-date" class="date muted"></span></div><p id="kids-week" class="week-caption"></p><h2 id="kids-title"></h2>
+    <div class="kids-reading"><span class="small-label">READ TOGETHER</span><strong id="kids-reading"></strong></div>
+    <p id="kids-body" class="kids-body"></p>
+    <div class="kids-prayer"><h3>Let's pray</h3><p id="kids-prayer"></p></div>
+    <div class="kids-challenge"><h3>Today's faith challenge</h3><p id="kids-challenge"></p></div>
+    <label class="completion"><input type="checkbox" id="kids-completed"><span><strong>I joined in today!</strong><small>Celebrate spending time with Jesus.</small></span></label></article>
+    <section class="card kids-progress"><h2>My 40-day adventure</h2><div id="kids-stars" class="kids-stars" aria-hidden="true"></div><p id="kids-progress" aria-live="polite"></p></section>
+    <section class="card safety-card"><h2>Grown-ups, join in!</h2><p>Read and pray together. Let children choose a short break from entertainment, games or other optional distractions. Children should eat their regular meals and drink water normally; this journey does not ask them to restrict food or fluids.</p></section>
+    <div class="page-buttons"><button id="kids-prev" type="button" class="secondary">Previous day</button><button id="kids-next" type="button" class="primary">Next day</button></div>
+  </section>
+  <section id="steps" aria-labelledby="steps-heading" hidden>
+    <div class="page-heading"><p class="eyebrow accent">GROW TOGETHER</p><h1 id="steps-heading">Next Steps</h1><p>Find your next step in the Ignite Church family.</p></div>
+    <div class="action-list">
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20would%20like%20to%20plan%20my%20first%20visit%20to%20Ignite%20Church." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">⌂</span><span><strong>Plan a Visit</strong><small>Join a Sunday service and introduce yourself to our welcome team.</small></span><span class="action-link">WhatsApp</span></a>
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20would%20like%20to%20stay%20connected%20with%20Ignite%20Church%20and%20receive%20public%20updates." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">◎</span><span><strong>Stay Connected</strong><small>Receive public church updates and stay in touch as you attend.</small></span><span class="action-link">WhatsApp</span></a>
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20have%20been%20attending%20Ignite%20and%20would%20like%20to%20enquire%20about%20the%20next%20Connect%20Session." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">◈</span><span><strong>Connect Session</strong><small>Register your interest in the official church orientation.</small></span><span class="action-link">WhatsApp</span></a>
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20have%20attended%20the%20Connect%20Session%20and%20would%20like%20guidance%20on%20membership%20registration." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">✓</span><span><strong>Membership Registration</strong><small>After the Connect Session, enquire about becoming a registered member.</small></span><span class="action-link">WhatsApp</span></a>
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20would%20like%20guidance%20on%20my%20discipleship%20class%20and%20the%20next%20intake." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">▤</span><span><strong>Discipleship Classes</strong><small>Registered members can enquire about Foundation 1, Foundation 2 and Pathfinder.</small></span><span class="action-link">WhatsApp</span></a>
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20would%20like%20to%20discuss%20serving%20and%20leadership%20development%20with%20the%20team." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">✦</span><span><strong>Serve &amp; Grow</strong><small>Explore serving and Leader-in-Training once discipleship engagement has begun.</small></span><span class="action-link">WhatsApp</span></a>
+    </div>
+    <p class="muted small placeholder-note">Membership follows the Connect Session. Discipleship and serving are coordinated by the church team; an enquiry does not automatically register you.</p>
+    <h2 class="support-heading">Prayer &amp; pastoral support</h2>
+    <div class="action-list">
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20would%20like%20to%20join%20a%20prayer%20gathering." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">✦</span><span><strong>Join a Prayer Gathering</strong><small>Pray and seek God together.</small></span><span class="action-link">WhatsApp</span></a>
+      <a class="card action" href="https://wa.me/267XXXXXXXX?text=Hello%20Ignite%2C%20I%20would%20like%20to%20talk%20to%20a%20pastor." target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">☏</span><span><strong>Talk to a Pastor</strong><small>Receive guidance and support.</small></span><span class="action-link">WhatsApp</span></a>
+    </div>
+    <p class="muted small placeholder-note">WhatsApp contact numbers are placeholders until Ignite confirms them.</p>
+    <section class="card safety-card"><h2>Fast safely</h2><p>If you have a medical condition, take medication, or are pregnant, speak to your healthcare professional. Adapt your fasting practice safely or choose to give up a non-food distraction. Do not change prescribed medication for a fast.</p></section>
+    <section class="card installation"><h2>Keep the journey close</h2><p>Install this app from your browser's menu using Add to Home Screen or Install app. Once downloaded, the daily readings are available offline.</p><button id="install" class="primary" hidden type="button">Install app</button></section>
+  </section>
+  <p id="notice" class="notice" role="status" hidden></p>
+</main>
+<nav class="bottom-nav" aria-label="Main navigation">
+<button type="button" data-tab="today" aria-current="page"><span class="nav-icon nav-today" aria-hidden="true"></span><span>Today</span></button>
+<button type="button" data-tab="devotional"><span class="nav-icon nav-book" aria-hidden="true"></span><span>Devotional</span></button>
+<button type="button" data-tab="kids"><span class="nav-icon nav-kids" aria-hidden="true">✦</span><span>Kids</span></button>
+<button type="button" data-tab="steps"><span class="nav-icon nav-steps" aria-hidden="true"></span><span>Next Steps</span></button>
+</nav>
+</div>
+<noscript>Please enable JavaScript to use the prayer companion.</noscript>
+</body>
+</html>
