@@ -5,14 +5,14 @@
 <meta name="theme-color" content="#14283e"><meta name="description" content="Ignite Hub — a prayer, devotional and worship companion hosted by Ignite Church Francistown. 40-day journey: 2 January to 10 February 2027.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
-<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v6.css">
-<script src="./app-v6.js" defer></script>
-<script src="./bible.js" defer></script>
+<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v7.css">
+<script src="./app-v7.js" defer></script>
+<script src="./bible-v7.js" defer></script>
 </head>
 <body>
 <div class="app">
 <header class="masthead">
-  <div class="brand"><strong>IGNITE HUB</strong><span>PRAYER · DEVOTION · WORSHIP</span></div>
+  <div class="brand"><strong>IGNITE HUB</strong><span>ENCOUNTER · SONSHIP · IMPACT · REVIVAL</span></div>
   <button id="theme" class="theme" type="button" aria-label="Switch to dark mode"><span aria-hidden="true">◐</span> <span id="themeText">Dark</span></button>
 </header>
 <main id="main" tabindex="-1">
@@ -46,7 +46,7 @@
         <label class="completion"><input type="checkbox" id="completed"><span><strong>Completed Day</strong><small>Mark this day as complete</small></span></label>
       </section>
     </div>
-    <section class="card worship-entry"><h2>Worship</h2><p>Spend time in His presence through worship.</p><button id="today-worship" class="secondary" type="button">Explore worship</button></section><section class="card progress-card"><div class="section-top"><h2>Your journey</h2><span class="muted small" id="progress-percent">0%</span></div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" aria-label="Days completed"><div id="progress-fill"></div></div><p id="progress-label">0 of 40 days completed</p><p class="muted small">Progress stays on this device.</p></section>
+    <section class="card daily-worship-card"><h2>Worship for this day</h2><a id="today-song-link" class="daily-song" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><span class="song-icon" aria-hidden="true">♫</span><span><strong id="today-song-title"></strong><small id="today-song-artist"></small></span><span class="song-go">YouTube ↗</span></a><p class="muted small">Opens YouTube · internet required.</p></section><button id="today-worship" class="secondary more-worship" type="button">Explore more worship</button><section class="card progress-card"><div class="section-top"><h2>Your journey</h2><span class="muted small" id="progress-percent">0%</span></div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" aria-label="Days completed"><div id="progress-fill"></div></div><p id="progress-label">0 of 40 days completed</p><p class="muted small">Progress stays on this device.</p></section>
     <section class="card roadmap"><h2>Explore the 40-day journey</h2><div id="week-list"></div></section>
     <section class="church-photo"><img src="./ignite-church.webp" alt="A minister speaking at Ignite Church" loading="lazy" width="480" height="640"><div><h2>Hosted by Ignite Church Francistown</h2><p>Everyone is welcome on this journey.</p><button id="connect" class="secondary" type="button">Get connected</button></div></section>
   </section>
@@ -62,6 +62,7 @@
       <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="dev-note"></p></div>
     </article>
     
+    <section class="card daily-worship-card"><h2>Worship for this day</h2><a id="dev-song-link" class="daily-song" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><span class="song-icon" aria-hidden="true">♫</span><span><strong id="dev-song-title"></strong><small id="dev-song-artist"></small></span><span class="song-go">YouTube ↗</span></a><p class="muted small">Opens YouTube · internet required.</p></section>
     <div class="page-buttons"><button id="prev" type="button" class="secondary">Previous day</button><button id="next" type="button" class="primary">Next day</button></div>
   </section>
   <section id="kids" aria-labelledby="kids-heading" hidden>
@@ -73,23 +74,23 @@
     <div class="kids-prayer"><h3>Let's pray</h3><p id="kids-prayer"></p></div>
     <div class="kids-challenge"><h3>Today's faith challenge</h3><p id="kids-challenge"></p></div>
     <button type="button" class="secondary share-trigger" data-share="kids"><span aria-hidden="true">↗</span> Share kids devotional</button><label class="completion"><input type="checkbox" id="kids-completed"><span><strong>I joined in today!</strong><small>Celebrate spending time with Jesus.</small></span></label></article>
-    <section class="card kids-worship"><h2>Sing &amp; worship together</h2><p>Choose a worship song with a grown-up and sing to Jesus.</p><button class="secondary" id="kids-worship" type="button">Explore kids worship</button></section><section class="card kids-progress"><h2>My 40-day adventure</h2><div id="kids-stars" class="kids-stars" aria-hidden="true"></div><p id="kids-progress" aria-live="polite"></p></section>
+    <section class="card daily-worship-card kids-worship-song"><h2>Sing & worship</h2><a id="kids-song-link" class="daily-song" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><span class="song-icon" aria-hidden="true">♫</span><span><strong id="kids-song-title"></strong><small id="kids-song-artist"></small></span><span class="song-go">YouTube ↗</span></a><p class="muted small">Ask a grown-up to open the video and sing with you.</p></section><button class="secondary kids-more-worship" id="kids-worship" type="button">More kids worship</button><section class="card kids-progress"><h2>My 40-day adventure</h2><div id="kids-stars" class="kids-stars" aria-hidden="true"></div><p id="kids-progress" aria-live="polite"></p></section>
     <section class="card safety-card"><h2>Grown-ups, join in!</h2><p>Read and pray together. Let children choose a short break from entertainment, games or other optional distractions. Children should eat their regular meals and drink water normally; this journey does not ask them to restrict food or fluids.</p></section>
     <div class="page-buttons"><button id="kids-prev" type="button" class="secondary">Previous day</button><button id="kids-next" type="button" class="primary">Next day</button></div>
   </section>
   <section id="bible" aria-labelledby="bible-heading" hidden>
-    <div class="page-heading"><p class="eyebrow accent">THE WORD OF GOD</p><h1 id="bible-heading">Bible</h1></div>
+    <div class="page-heading"><p class="eyebrow accent">THE WORD OF GOD</p><h1 id="bible-heading">Bible</h1></div><div class="bible-return-bar"><button type="button" class="secondary bible-return" data-bible-return>← Back to devotional</button></div>
     <section class="card bible-controls" aria-label="Choose Scripture">
       <label for="bible-version">Translation</label>
-      <div class="select-shell"><select id="bible-version"><option value="KJV">KJV — King James Version</option><option value="NIV">NIV — New International Version</option><option value="AMP">AMP — Amplified Bible</option><option value="MSG">MSG — The Message</option><option value="TPT">TPT — The Passion Translation</option></select><span aria-hidden="true">⌄</span></div>
-      <div class="bible-picker"><div><label for="bible-book">Book</label><div class="select-shell"><select id="bible-book"></select><span aria-hidden="true">⌄</span></div></div><div><label for="bible-chapter">Chapter</label><div class="select-shell"><select id="bible-chapter"></select><span aria-hidden="true">⌄</span></div></div></div>
+      <div class="select-shell"><select id="bible-version"><option value="NIV">NIV — New International Version</option><option value="KJV">KJV — King James Version (offline)</option><option value="AMP">AMP — Amplified Bible</option><option value="MSG">MSG — The Message</option><option value="TPT">TPT — The Passion Translation (selected books)</option></select><span aria-hidden="true">⌄</span></div>
+      <section class="online-panel" id="online-reader" aria-label="Read selected Scripture" hidden><h2 id="bible-online-title"></h2><p id="bible-online-note" class="muted small"></p><a id="bible-online-link" class="primary bible-open" href="https://www.bible.com/" target="_blank" rel="noopener noreferrer">Read NIV on YouVersion ↗</a><p class="small muted">Opens separately. Return to Ignite Hub when you finish reading. Choose KJV for offline reading.</p></section><div class="bible-picker"><div><label for="bible-book">Book</label><div class="select-shell"><select id="bible-book"></select><span aria-hidden="true">⌄</span></div></div><div><label for="bible-chapter">Chapter</label><div class="select-shell"><select id="bible-chapter"></select><span aria-hidden="true">⌄</span></div></div></div>
       <form id="bible-search" class="bible-search"><label for="bible-reference" class="small-label">Go to a Scripture</label><div><input type="search" id="bible-reference" placeholder="e.g. Hebrews 2:10" autocomplete="off"><button type="submit" class="primary">Go</button></div><p id="bible-search-message" role="status" class="muted small"></p></form>
       <button type="button" id="bible-today" class="secondary">Today's Scripture</button>
     </section>
     <section class="card bible-reader" id="kjv-reader" aria-labelledby="bible-chapter-title"><div class="section-top"><p class="eyebrow accent">KING JAMES VERSION</p><div class="font-controls" aria-label="Reading text size"><button type="button" id="bible-smaller" aria-label="Smaller text">A−</button><button type="button" id="bible-larger" aria-label="Larger text">A+</button></div></div><h2 id="bible-chapter-title"></h2><p id="bible-status" class="muted small" role="status"></p><div id="bible-verses" class="bible-verses"></div><div class="page-buttons"><button id="bible-prev" type="button" class="secondary">Previous chapter</button><button id="bible-next" type="button" class="primary">Next chapter</button></div></section>
-    <section class="card" id="online-reader" hidden><h2 id="bible-online-title"></h2><p id="bible-online-note">This translation is available online through YouVersion. Internet access is required.</p><a id="bible-online-link" class="primary bible-open" href="https://www.bible.com/" target="_blank" rel="noopener noreferrer">Read on YouVersion</a><p class="small muted">The modern translations are not stored in Ignite Hub.</p></section>
+    
     <section class="card"><h2>Read KJV offline</h2><p>Books you open are saved on this device when storage is available. Download all 66 books once for offline reading. This is optional and uses several MB of data.</p><button id="bible-download" type="button" class="primary bible-open">Download entire KJV</button><p id="bible-offline-status" class="small muted" role="status"></p></section>
-    <p class="muted small">KJV is the public-domain King James text. Digital edition: <a href="https://github.com/aruljohn/Bible-kjv" target="_blank" rel="noopener noreferrer">Arul John Bible-kjv</a> · <a href="./bible-license.txt" target="_blank" rel="noopener noreferrer">source license</a>. Other versions open on YouVersion.</p>
+    <button type="button" class="secondary bible-return bible-return-bottom" data-bible-return>← Back to devotional</button><p class="muted small">KJV is the public-domain King James text. Digital edition: <a href="https://github.com/aruljohn/Bible-kjv" target="_blank" rel="noopener noreferrer">Arul John Bible-kjv</a> · <a href="./bible-license.txt" target="_blank" rel="noopener noreferrer">source license</a>. Other versions open on YouVersion.</p>
   </section>
   <section id="worship" aria-labelledby="worship-heading" hidden>
   <div class="page-heading"><p class="eyebrow accent">WORSHIP &amp; FELLOWSHIP</p><h1 id="worship-heading">Worship</h1><p>Make time to minister to the Lord in worship alongside your daily prayer and Scripture.</p></div>

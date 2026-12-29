@@ -18,7 +18,17 @@
       "reading": "Romans 12:1",
       "devotional": "Jesus loves you every day, not only when you do something right. You can worship Him by offering your words, choices and time to Him. Today is the start of our forty-day journey. Tell Jesus you want to know Him better and let Him help you make good choices.",
       "prayer": "Jesus, thank You for loving me; help me live for You today.",
-      "challenge": "Choose a time to put a screen away and pray with your family."
+      "challenge": "Choose a time to put a screen away and pray with your family.",
+      "worship": {
+        "title": "This Is Amazing Grace",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
+      }
+    },
+    "worship": {
+      "title": "Have It All",
+      "artist": "Bethel Music",
+      "url": "https://www.youtube.com/watch?v=Ni1gysspGns"
     }
   },
   {
@@ -40,7 +50,17 @@
       "reading": "Psalm 27:4",
       "devotional": "David wanted to spend time with God more than anything else. We all have favourite things, but there is someone who loves us more than anyone: Jesus. You can talk to Him when you wake up, when you play, or before you sleep. He is always worth making time for.",
       "prayer": "Jesus, help me enjoy spending time with You.",
-      "challenge": "Ask a grown-up to read Psalm 27:4 with you instead of watching a video."
+      "challenge": "Ask a grown-up to read Psalm 27:4 with you instead of watching a video.",
+      "worship": {
+        "title": "Chasing You",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
+      }
+    },
+    "worship": {
+      "title": "You Are My One Thing",
+      "artist": "Bethel Music • Hannah McClure",
+      "url": "https://www.youtube.com/watch?v=lHptBGS_tAo"
     }
   },
   {
@@ -62,7 +82,17 @@
       "reading": "Psalm 63:1",
       "devotional": "Sometimes you miss someone you love and want to be close to them. David wanted to be close to God, even when he was in a difficult place. You can tell God when you are happy, sad or worried. He listens when you pray and cares about your heart.",
       "prayer": "God, I want to know You more and trust You every day.",
-      "challenge": "Draw something that reminds you of God's love and show it to your family."
+      "challenge": "Draw something that reminds you of God's love and show it to your family.",
+      "worship": {
+        "title": "Deep Cries Out",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=1gFwpOjF-5o"
+      }
+    },
+    "worship": {
+      "title": "I Want Jesus",
+      "artist": "John Wilds • Bethel Music",
+      "url": "https://www.youtube.com/watch?v=pwDrb8hT3Fk"
     }
   },
   {
@@ -84,7 +114,17 @@
       "reading": "Revelation 2:4–5",
       "devotional": "Sometimes we can do something because we have to, instead of because we love someone. Jesus wants our hearts, not just our church attendance. When you pray or sing, remember that you are talking to someone who loves you. You can tell Him exactly how much He means to you.",
       "prayer": "Jesus, help me love You with a happy and honest heart.",
-      "challenge": "Sing a song about Jesus together instead of using your usual entertainment time."
+      "challenge": "Sing a song about Jesus together instead of using your usual entertainment time.",
+      "worship": {
+        "title": "One Thing Remains",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
+      }
+    },
+    "worship": {
+      "title": "No One Ever Cared for Me Like Jesus",
+      "artist": "Steffany Gretzinger",
+      "url": "https://www.youtube.com/watch?v=wapXZkU-jFM"
     }
   },
   {
@@ -106,7 +146,17 @@
       "reading": "John 15:5",
       "devotional": "A branch needs to stay connected to a plant to grow. Jesus used this picture to teach us that we need to stay close to Him. When we pray, read the Bible and practise His love, we learn to follow Him. We can ask Him for help every day.",
       "prayer": "Jesus, help me stay close to You and show Your love.",
-      "challenge": "Find a plant with a grown-up and talk about how its branches grow."
+      "challenge": "Find a plant with a grown-up and talk about how its branches grow.",
+      "worship": {
+        "title": "Chasing You",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
+      }
+    },
+    "worship": {
+      "title": "King of My Heart",
+      "artist": "Steffany Gretzinger & Jeremy Riddle",
+      "url": "https://www.youtube.com/watch?v=pomqj7acJc4"
     }
   },
   {
@@ -128,7 +178,17 @@
       "reading": "Psalm 91:1–2",
       "devotional": "A quiet place can help you talk to God without distractions. You do not need fancy words or a special room. You can pray beside your bed, in the garden or with your family. God cares about everything in your heart and wants you to know His love.",
       "prayer": "Father, thank You that I can talk to You anywhere.",
-      "challenge": "Choose a quiet spot with a grown-up and pray together."
+      "challenge": "Choose a quiet spot with a grown-up and pray together.",
+      "worship": {
+        "title": "You Make Me Brave",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
+      }
+    },
+    "worship": {
+      "title": "Defender",
+      "artist": "Steffany Gretzinger",
+      "url": "https://www.youtube.com/watch?v=MJ9cov1lk64"
     }
   },
   {
@@ -150,7 +210,17 @@
       "reading": "John 14:23",
       "devotional": "Jesus teaches us that He wants to be close to us. We do not leave God behind when we leave church. We can be kind at home, help someone at school and pray wherever we go. Our choices can show other people what Jesus is like.",
       "prayer": "Jesus, help Your love be seen in my home.",
-      "challenge": "Do one helpful job at home and thank Jesus as you do it."
+      "challenge": "Do one helpful job at home and thank Jesus as you do it.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "Here As In Heaven",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=uxTc98K9OeU"
     }
   },
   {
@@ -172,7 +242,17 @@
       "reading": "Hebrews 2:10",
       "devotional": "Jesus came to bring people into God's family. We do not have to earn a place by being the most important person. Jesus loves us and teaches us how to follow Him. When we live like Jesus, we can show others God's kindness, truth and care.",
       "prayer": "Jesus, thank You for bringing me close to God.",
-      "challenge": "Tell someone at home one thing you love about Jesus."
+      "challenge": "Tell someone at home one thing you love about Jesus.",
+      "worship": {
+        "title": "This Is Amazing Grace",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
+      }
+    },
+    "worship": {
+      "title": "The Lamb (Alleluia)",
+      "artist": "John Wilds • Bethel Music",
+      "url": "https://www.youtube.com/watch?v=mFWQaDr11Ac"
     }
   },
   {
@@ -194,7 +274,17 @@
       "reading": "John 1:12",
       "devotional": "The Bible says people who receive Jesus become God's children. God does not love you because you win a competition or get every answer right. He loves you because of His kindness. You can show that same kindness to a friend who feels left out.",
       "prayer": "Father, thank You that You welcome us into Your family.",
-      "challenge": "Invite someone who is on their own to join an activity, with a grown-up's help."
+      "challenge": "Invite someone who is on their own to join an activity, with a grown-up's help.",
+      "worship": {
+        "title": "One Thing Remains",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
+      }
+    },
+    "worship": {
+      "title": "Out of Hiding",
+      "artist": "Steffany Gretzinger",
+      "url": "https://www.youtube.com/watch?v=XFkDqQtfs0w"
     }
   },
   {
@@ -216,7 +306,17 @@
       "reading": "Romans 8:15",
       "devotional": "Sometimes we feel afraid or unsure. God's Word reminds us that we can speak to Him as our loving Father. When you are nervous about school, friendships or something new, tell Him how you feel. You can also ask a trusted grown-up to help you.",
       "prayer": "Father, help me trust You when I feel afraid.",
-      "challenge": "Pray about one thing that worries you and talk about it with a trusted grown-up."
+      "challenge": "Pray about one thing that worries you and talk about it with a trusted grown-up.",
+      "worship": {
+        "title": "You Make Me Brave",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
+      }
+    },
+    "worship": {
+      "title": "No Longer Slaves",
+      "artist": "Bethel Music • Jonathan & Melissa Helser",
+      "url": "https://www.youtube.com/watch?v=XxkNj5hcy5E"
     }
   },
   {
@@ -238,7 +338,17 @@
       "reading": "Ephesians 1:5–6",
       "devotional": "God loves you even when you are learning and make mistakes. You do not need to be better than your friends to be special to Him. You can celebrate when someone else does well, because God's love is not a prize that only one person can win.",
       "prayer": "Jesus, help me remember that I am loved and encourage others.",
-      "challenge": "Give someone a kind compliment without expecting one back."
+      "challenge": "Give someone a kind compliment without expecting one back.",
+      "worship": {
+        "title": "One Thing Remains",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
+      }
+    },
+    "worship": {
+      "title": "Pieces",
+      "artist": "Steffany Gretzinger",
+      "url": "https://www.youtube.com/watch?v=fI9aqfmVmPc"
     }
   },
   {
@@ -260,7 +370,17 @@
       "reading": "Galatians 3:28–29",
       "devotional": "People come from different homes, speak different languages and have different gifts. Jesus brings believers together as one family. We do not have to be exactly alike to belong. God's love teaches us to include others and share what we have with a joyful heart.",
       "prayer": "Jesus, help me welcome people who are different from me.",
-      "challenge": "Share a game, toy or activity with someone and let them choose too."
+      "challenge": "Share a game, toy or activity with someone and let them choose too.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "Homecoming",
+      "artist": "Bethel Music • Bethany Wohrle",
+      "url": "https://www.youtube.com/watch?v=9viFnjFyNvY"
     }
   },
   {
@@ -282,7 +402,17 @@
       "reading": "Colossians 1:27",
       "devotional": "Jesus gives us hope when something is hard. When you cannot solve a problem alone, you can ask Him for help and talk to someone you trust. His love can help you keep trying, tell the truth and be kind even when you feel disappointed.",
       "prayer": "Jesus, fill my heart with hope and help me keep following You.",
-      "challenge": "Encourage someone who is facing a difficult day."
+      "challenge": "Encourage someone who is facing a difficult day.",
+      "worship": {
+        "title": "Deep Cries Out",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=1gFwpOjF-5o"
+      }
+    },
+    "worship": {
+      "title": "So Si Nze Naye Kristo Munze",
+      "artist": "Phaneroo Choir",
+      "url": "https://www.youtube.com/watch?v=IPGQJ_wyZcU"
     }
   },
   {
@@ -304,7 +434,17 @@
       "reading": "Galatians 4:6–7",
       "devotional": "As you get older, you learn new things and take on new responsibilities. Growing with Jesus is like that too. You learn to say sorry, keep promises, listen carefully and help others. You don't need to grow all at once. Jesus helps you take one step at a time.",
       "prayer": "Jesus, help me learn and grow a little more every day.",
-      "challenge": "Choose one responsibility you can complete cheerfully today."
+      "challenge": "Choose one responsibility you can complete cheerfully today.",
+      "worship": {
+        "title": "Breaking Through",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
+      }
+    },
+    "worship": {
+      "title": "The Narrow Way",
+      "artist": "Steffany Gretzinger",
+      "url": "https://www.youtube.com/watch?v=ob2Wxc4pgyE"
     }
   },
   {
@@ -326,7 +466,17 @@
       "reading": "Proverbs 23:26",
       "devotional": "God cares about what happens inside your heart. He wants you to be honest, kind and willing to learn, even when nobody is watching. When you do something wrong, you can say sorry and ask Jesus to help you make a better choice next time.",
       "prayer": "Jesus, help my heart be honest and kind.",
-      "challenge": "Do the right thing today even if nobody sees you."
+      "challenge": "Do the right thing today even if nobody sees you.",
+      "worship": {
+        "title": "Chasing You",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
+      }
+    },
+    "worship": {
+      "title": "Strip It All Away",
+      "artist": "John Wilds",
+      "url": "https://www.youtube.com/watch?v=fUVXbIOKoG8"
     }
   },
   {
@@ -348,7 +498,17 @@
       "reading": "Psalm 51:10",
       "devotional": "Everyone makes mistakes. David asked God for a clean heart when he did something wrong. You can also tell God the truth, ask for forgiveness and learn to make things right. Saying sorry can be brave, and Jesus helps us begin again with love.",
       "prayer": "God, forgive me and help me make better choices.",
-      "challenge": "If you have hurt someone, say sorry and ask a grown-up for help making it right."
+      "challenge": "If you have hurt someone, say sorry and ask a grown-up for help making it right.",
+      "worship": {
+        "title": "This Is Amazing Grace",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
+      }
+    },
+    "worship": {
+      "title": "O Come to the Altar",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=rYQ5yXCc_CA"
     }
   },
   {
@@ -370,7 +530,17 @@
       "reading": "Ephesians 4:23–24",
       "devotional": "Sometimes thoughts make us feel worried, angry or left out. God's Word reminds us that we can choose what we pay attention to. When you feel upset, pause, ask Jesus for help and remember something true and kind. A trusted adult can help you think things through.",
       "prayer": "Jesus, help me think about what is true, good and kind.",
-      "challenge": "Write or draw one truth about God's love and put it somewhere you will see it."
+      "challenge": "Write or draw one truth about God's love and put it somewhere you will see it.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "Give Me Faith",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=n_Voi3JM8ZA"
     }
   },
   {
@@ -392,7 +562,17 @@
       "reading": "Colossians 3:13",
       "devotional": "When someone hurts your feelings, you can talk to Jesus and a trusted grown-up. Forgiveness means learning not to hold on to the desire to hurt someone back. It does not mean you must stay somewhere unsafe. God wants us to be kind, honest and safe.",
       "prayer": "Jesus, help me forgive and ask for help when I need it.",
-      "challenge": "Talk with a trusted grown-up about a hurt or misunderstanding."
+      "challenge": "Talk with a trusted grown-up about a hurt or misunderstanding.",
+      "worship": {
+        "title": "Freedom",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=IrgViuuyYAQ"
+      }
+    },
+    "worship": {
+      "title": "Thank You Jesus",
+      "artist": "Jesus Image",
+      "url": "https://www.youtube.com/watch?v=Q6QSGjcAfxg"
     }
   },
   {
@@ -414,7 +594,17 @@
       "reading": "Galatians 5:22–23",
       "devotional": "Fruit grows on healthy plants. The Bible also talks about good things that grow in our lives when we follow Jesus, such as love, kindness and patience. You can ask God to help one of those qualities grow today, especially when something does not go your way.",
       "prayer": "Holy Spirit, help good fruit grow in my heart.",
-      "challenge": "Pick kindness, patience or gentleness and practise it throughout today."
+      "challenge": "Pick kindness, patience or gentleness and practise it throughout today.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "God I Look to You",
+      "artist": "Jenn Johnson • Bethel",
+      "url": "https://www.youtube.com/watch?v=8lFdq2Yts3Q"
     }
   },
   {
@@ -436,7 +626,17 @@
       "reading": "Galatians 4:19",
       "devotional": "When we spend time with Jesus, we learn to act more like Him. We can practise being honest, sharing, helping and saying sorry. Learning takes time, and we can ask for help when we get it wrong. Jesus is patient with us as we grow.",
       "prayer": "Jesus, help me become more like You in the way I treat people.",
-      "challenge": "Choose one kind thing Jesus would do and try to do it today."
+      "challenge": "Choose one kind thing Jesus would do and try to do it today.",
+      "worship": {
+        "title": "Chasing You",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
+      }
+    },
+    "worship": {
+      "title": "Available",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=mTSQun6B66E"
     }
   },
   {
@@ -458,7 +658,17 @@
       "reading": "2 Corinthians 3:18",
       "devotional": "When you look carefully at a good example, you can learn from it. Jesus is our best example. The more we learn about Him and practise His ways, the more we learn to love like He does. God helps us change one step at a time.",
       "prayer": "Holy Spirit, help me learn from Jesus and show His love.",
-      "challenge": "Tell your family one thing you have learned about Jesus during this week."
+      "challenge": "Tell your family one thing you have learned about Jesus during this week.",
+      "worship": {
+        "title": "Breaking Through",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
+      }
+    },
+    "worship": {
+      "title": "Yeshua",
+      "artist": "Jesus Image",
+      "url": "https://www.youtube.com/watch?v=ivUb1K0B0zE"
     }
   },
   {
@@ -480,7 +690,17 @@
       "reading": "Joshua 24:15",
       "devotional": "Joshua chose to serve God with his household. You can help your home honour Jesus by praying, being helpful and showing kindness. Your family may not be perfect, and that's okay. God can help each person grow as we learn to love and respect one another.",
       "prayer": "Jesus, bless my home and teach us to love each other.",
-      "challenge": "Choose a short time for family prayer today."
+      "challenge": "Choose a short time for family prayer today.",
+      "worship": {
+        "title": "One Thing Remains",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
+      }
+    },
+    "worship": {
+      "title": "The Blessing",
+      "artist": "Kari Jobe, Cody Carnes & Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=gcZ_chRtwLI"
     }
   },
   {
@@ -502,7 +722,17 @@
       "reading": "Ephesians 5:2",
       "devotional": "Jesus teaches us to love people by being kind and helpful. At home, grown-ups and children all deserve respect. You can pray for parents, caregivers and families to love each other well. If something ever makes you feel unsafe, you can tell a trusted grown-up.",
       "prayer": "Jesus, help the people in my family love and respect one another.",
-      "challenge": "Make a thank-you card for a parent, caregiver or another trusted grown-up."
+      "challenge": "Make a thank-you card for a parent, caregiver or another trusted grown-up.",
+      "worship": {
+        "title": "This Is Amazing Grace",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
+      }
+    },
+    "worship": {
+      "title": "Build My Life",
+      "artist": "Bethel Music • Pat Barrett",
+      "url": "https://www.youtube.com/watch?v=sOO7YDSnlkQ"
     }
   },
   {
@@ -524,7 +754,17 @@
       "reading": "Proverbs 24:3–4",
       "devotional": "A strong house needs good building blocks. A loving home needs kindness, listening, sharing and helping. You can be part of building a peaceful home by doing your responsibilities and using gentle words. Ask God to help your family make wise choices together.",
       "prayer": "Father, help my family build our home with love and wisdom.",
-      "challenge": "Help with one household task and listen carefully when someone speaks."
+      "challenge": "Help with one household task and listen carefully when someone speaks.",
+      "worship": {
+        "title": "You Make Me Brave",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
+      }
+    },
+    "worship": {
+      "title": "Trust In God",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=QS04WbSnxok"
     }
   },
   {
@@ -546,7 +786,17 @@
       "reading": "Isaiah 54:13",
       "devotional": "God cares about every child. You can learn about Him at home, at church, in the Bible and through people who teach you His love. You are allowed to ask questions and take time to understand. God wants you to know that you are valuable.",
       "prayer": "Father, bless me and all the children in my community.",
-      "challenge": "Ask a grown-up a question about God or today's Scripture."
+      "challenge": "Ask a grown-up a question about God or today's Scripture.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "You Make Me Brave",
+      "artist": "Bethel Music • Amanda Cook",
+      "url": "https://www.youtube.com/watch?v=6Hi-VMxT6fc"
     }
   },
   {
@@ -568,7 +818,17 @@
       "reading": "Psalm 78:4",
       "devotional": "The Bible tells us to share stories of the good things God has done. Your family may have stories about a prayer, a difficult time or a moment of kindness. Listening helps you learn about God, and one day you can tell others your own story too.",
       "prayer": "Jesus, help me learn about Your goodness and share it with others.",
-      "challenge": "Ask someone older to tell you a story of God's kindness."
+      "challenge": "Ask someone older to tell you a story of God's kindness.",
+      "worship": {
+        "title": "Never Gonna Stop Singing",
+        "artist": "Jesus Culture song • RezKids",
+        "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
+      }
+    },
+    "worship": {
+      "title": "Same God",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=7UuM3X4VToI"
     }
   },
   {
@@ -590,7 +850,17 @@
       "reading": "Colossians 3:12–15",
       "devotional": "Friends and family sometimes disagree. Jesus teaches us to use gentle words, listen and say sorry when we make a mistake. We cannot always fix everything ourselves, and a trusted grown-up can help. Real peace means treating people with kindness and staying safe.",
       "prayer": "Jesus, help me make peace and be kind even when we disagree.",
-      "challenge": "Choose a gentle word when you feel upset, and ask for help if needed."
+      "challenge": "Choose a gentle word when you feel upset, and ask for help if needed.",
+      "worship": {
+        "title": "Freedom",
+        "artist": "Jesus Culture song • Cornerstone Kids",
+        "url": "https://www.youtube.com/watch?v=nrNfjx8whs0"
+      }
+    },
+    "worship": {
+      "title": "Do It Again",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=ZOBIPb-6PTc"
     }
   },
   {
@@ -612,7 +882,17 @@
       "reading": "2 Timothy 1:5",
       "devotional": "Timothy learned about faith from his mother and grandmother. People who love Jesus can help children learn about God by praying, telling Bible stories and setting a good example. You can also help someone else learn by being kind and sharing what you know about Jesus.",
       "prayer": "Jesus, thank You for the people who teach me about You.",
-      "challenge": "Draw or write a thank-you message for someone who helps you learn about God."
+      "challenge": "Draw or write a thank-you message for someone who helps you learn about God.",
+      "worship": {
+        "title": "One Thing Remains",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
+      }
+    },
+    "worship": {
+      "title": "Goodness of God",
+      "artist": "Bethel Music • Jenn Johnson",
+      "url": "https://www.youtube.com/watch?v=n0FBb6hnwTo"
     }
   },
   {
@@ -634,7 +914,17 @@
       "reading": "Psalm 5:12",
       "devotional": "God is kind and cares for us every day. Sometimes He gives us opportunities to learn, help or make a new friend. We can thank Him for these gifts without thinking we are better than others. We can also share kindness whenever we have the chance.",
       "prayer": "God, thank You for Your kindness; help me be kind to someone else.",
-      "challenge": "Thank God for one good opportunity and share something kind with a friend."
+      "challenge": "Thank God for one good opportunity and share something kind with a friend.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "Jireh",
+      "artist": "Elevation Worship & Maverick City",
+      "url": "https://www.youtube.com/watch?v=mC-zw0zCCtg"
     }
   },
   {
@@ -656,7 +946,17 @@
       "reading": "Psalm 90:17",
       "devotional": "Schoolwork, chores and helping other people are ways you can honour God. You do not have to do everything perfectly. Ask Jesus to help you be honest, learn new things and complete your responsibilities. Remember to rest, play and enjoy the good gifts God gives you too.",
       "prayer": "Father, help me do my work with joy and kindness.",
-      "challenge": "Finish a small responsibility without being reminded, then enjoy a break."
+      "challenge": "Finish a small responsibility without being reminded, then enjoy a break.",
+      "worship": {
+        "title": "You Make Me Brave",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
+      }
+    },
+    "worship": {
+      "title": "He Has Done Great Things",
+      "artist": "John Wilds • Bethel Music",
+      "url": "https://www.youtube.com/watch?v=9QfU7aPbHGA"
     }
   },
   {
@@ -678,7 +978,17 @@
       "reading": "Isaiah 54:2",
       "devotional": "When friends come to visit, we make room for them. At church, we can also make room in our hearts for people who are new. Jesus loves every person, so we can smile, say hello and help someone feel welcome. A little kindness can make a difference.",
       "prayer": "Jesus, help our church welcome people with love.",
-      "challenge": "Practise welcoming a new person with a smile and kind words."
+      "challenge": "Practise welcoming a new person with a smile and kind words.",
+      "worship": {
+        "title": "Breaking Through",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
+      }
+    },
+    "worship": {
+      "title": "God of Revival",
+      "artist": "Bethel Music • Brian & Jenn Johnson",
+      "url": "https://www.youtube.com/watch?v=VFWF9rSAWF8"
     }
   },
   {
@@ -700,7 +1010,17 @@
       "reading": "Colossians 4:3–4",
       "devotional": "Good news is something wonderful you can share. Jesus loves people and invites them to follow Him. You can talk about His kindness when someone asks you about church or the Bible. You can also show His love by being helpful, respectful and a good listener.",
       "prayer": "Jesus, help me share Your love through my words and actions.",
-      "challenge": "Tell someone one kind thing you have learned about Jesus."
+      "challenge": "Tell someone one kind thing you have learned about Jesus.",
+      "worship": {
+        "title": "Never Gonna Stop Singing",
+        "artist": "Jesus Culture song • RezKids",
+        "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
+      }
+    },
+    "worship": {
+      "title": "Raise a Hallelujah",
+      "artist": "Bethel Music • Jonathan & Melissa Helser",
+      "url": "https://www.youtube.com/watch?v=awkO61T6i0k"
     }
   },
   {
@@ -722,7 +1042,17 @@
       "reading": "Matthew 9:37–38",
       "devotional": "Jesus cared about people who needed help. He asked His followers to pray for more people to serve and share God's love. You can be a little helper by praying for someone, welcoming a visitor or doing a kind thing for a neighbour with your family's help.",
       "prayer": "Jesus, help us care for people who need Your love.",
-      "challenge": "Pray with a grown-up for someone who is new to your church or community."
+      "challenge": "Pray with a grown-up for someone who is new to your church or community.",
+      "worship": {
+        "title": "Deep Cries Out",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=1gFwpOjF-5o"
+      }
+    },
+    "worship": {
+      "title": "For the One",
+      "artist": "Bethel Music • Jenn Johnson",
+      "url": "https://www.youtube.com/watch?v=2Y1ROPUdUNU"
     }
   },
   {
@@ -744,7 +1074,17 @@
       "reading": "1 Timothy 2:1–2",
       "devotional": "God cares about the people of Botswana, and the people of every country. We can pray for leaders to make wise choices, for teachers and healthcare workers, and for families who need help. We can also care for our community by being kind and responsible.",
       "prayer": "God, bless Botswana and help our leaders care for people wisely.",
-      "challenge": "Pray for three people who help your community, such as a teacher, nurse or neighbour."
+      "challenge": "Pray for three people who help your community, such as a teacher, nurse or neighbour.",
+      "worship": {
+        "title": "You Are Good",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=433rOj7777k"
+      }
+    },
+    "worship": {
+      "title": "Osaniide Kitibwa Kyo",
+      "artist": "Phaneroo Choir",
+      "url": "https://www.youtube.com/watch?v=8_rZ4soFcNw"
     }
   },
   {
@@ -766,7 +1106,17 @@
       "reading": "John 3:16",
       "devotional": "God loves people everywhere, not only in Botswana. People live in different countries, speak many languages and have different kinds of homes. Some children are having difficult days. We can ask God to help them feel safe, cared for and loved, just as we want for ourselves.",
       "prayer": "Jesus, bless children and families all around the world.",
-      "challenge": "Choose a country with your family and pray for the people who live there."
+      "challenge": "Choose a country with your family and pray for the people who live there.",
+      "worship": {
+        "title": "Never Gonna Stop Singing",
+        "artist": "Jesus Culture song • RezKids",
+        "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
+      }
+    },
+    "worship": {
+      "title": "Holy Forever",
+      "artist": "Bethel Music • Jenn Johnson & CeCe Winans",
+      "url": "https://www.youtube.com/watch?v=VhdAZ2aQtBk"
     }
   },
   {
@@ -788,7 +1138,17 @@
       "reading": "Romans 8:19",
       "devotional": "God wants people who follow Jesus to show His love in the world. Sometimes the world has hard things happening, but we can still help in small ways. Caring for animals, keeping our surroundings clean and being kind to people are ways to practise caring for God's creation.",
       "prayer": "Jesus, help me care for the people and world You made.",
-      "challenge": "With a grown-up, care for a plant or clean up a safe area near your home."
+      "challenge": "With a grown-up, care for a plant or clean up a safe area near your home.",
+      "worship": {
+        "title": "You Make Me Brave",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
+      }
+    },
+    "worship": {
+      "title": "We Will Not Be Shaken",
+      "artist": "Bethel Music • Brian Johnson",
+      "url": "https://www.youtube.com/watch?v=2ykLMilX1CU"
     }
   },
   {
@@ -810,7 +1170,17 @@
       "reading": "Acts 1:8",
       "devotional": "Jesus promised His followers help from the Holy Spirit. Sometimes doing what is right takes courage, such as telling the truth or including someone who feels left out. You can ask the Holy Spirit to help you make wise and kind choices, even when you feel nervous.",
       "prayer": "Holy Spirit, give me courage to do what is right.",
-      "challenge": "Choose one brave and kind action today, with a grown-up's help if needed."
+      "challenge": "Choose one brave and kind action today, with a grown-up's help if needed.",
+      "worship": {
+        "title": "Breaking Through",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
+      }
+    },
+    "worship": {
+      "title": "Spirit Move",
+      "artist": "Bethel Music • Kalley Heiligenthal",
+      "url": "https://www.youtube.com/watch?v=K-wvSGOJA_c"
     }
   },
   {
@@ -832,7 +1202,17 @@
       "reading": "Ephesians 5:8–9",
       "devotional": "A light helps people see in a dark place. Jesus wants His followers to show goodness, kindness and honesty. You can shine His light when you tell the truth, help someone who is struggling and use gentle words. Even small acts of love can help someone feel encouraged.",
       "prayer": "Jesus, help my life shine with Your love and truth.",
-      "challenge": "Do one kind thing today without needing anyone to notice."
+      "challenge": "Do one kind thing today without needing anyone to notice.",
+      "worship": {
+        "title": "Chasing You",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
+      }
+    },
+    "worship": {
+      "title": "Worthy",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=Ak5WTb-mgeA"
     }
   },
   {
@@ -854,7 +1234,17 @@
       "reading": "1 John 4:17–19",
       "devotional": "Jesus loves us first, and His love can help us be brave and kind. You do not need to pretend to be strong when you feel scared. You can tell God and a trusted grown-up how you feel. He helps us learn to love people well.",
       "prayer": "Father, help me remember Your love and be brave and kind.",
-      "challenge": "Think of someone who needs encouragement and tell them something kind."
+      "challenge": "Think of someone who needs encouragement and tell them something kind.",
+      "worship": {
+        "title": "Freedom",
+        "artist": "Bethel Music Kids",
+        "url": "https://www.youtube.com/watch?v=IrgViuuyYAQ"
+      }
+    },
+    "worship": {
+      "title": "See a Victory",
+      "artist": "Elevation Worship",
+      "url": "https://www.youtube.com/watch?v=YNd-PbVhnvA"
     }
   },
   {
@@ -876,7 +1266,17 @@
       "reading": "Isaiah 60:1–3",
       "devotional": "We have reached the end of our forty days, but our friendship with Jesus keeps growing. Think about something you learned and something kind you did. You can keep praying, learning the Bible and helping others throughout the year. Every little step of growing with Jesus matters.",
       "prayer": "Jesus, thank You for this journey; help me keep learning, praying and loving others.",
-      "challenge": "Celebrate with your family and choose one activity with Jesus to keep doing each week."
+      "challenge": "Celebrate with your family and choose one activity with Jesus to keep doing each week.",
+      "worship": {
+        "title": "Never Gonna Stop Singing",
+        "artist": "Jesus Culture song • RezKids",
+        "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
+      }
+    },
+    "worship": {
+      "title": "Is He Worthy",
+      "artist": "Jesus Image",
+      "url": "https://www.youtube.com/watch?v=3QTjA3uUVXM"
     }
   }
 ]
