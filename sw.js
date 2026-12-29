@@ -1,7 +1,7 @@
 'use strict';
-const CACHE='ignite-hub-2027-v4-prayer';
-const ASSETS=['./','./index.html','./styles-v4.css','./app-v4.js','./bible.js','./bible-license.txt','./ignite-church.webp','./content.json','./manifest.json','./icon-192.png','./icon-512.png'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
+const CACHE='ignite-hub-2027-v5-prayer';
+const ASSETS=['./','./index.html','./styles-v4.css','./app-v5.js','./bible.js','./bible-license.txt','./ignite-church.webp','./content.json?v=5','./manifest.json','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('ignite-40-days-')||k.startsWith('ignite-hub-2027-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;
