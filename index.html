@@ -5,8 +5,9 @@
 <meta name="theme-color" content="#14283e"><meta name="description" content="Ignite Church Francistown — 40 days of prayer and fasting, 2 January to 10 February 2027.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
-<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v3.css">
-<script src="./app-v3.js" defer></script>
+<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v4.css">
+<script src="./app-v4.js" defer></script>
+<script src="./bible.js" defer></script>
 </head>
 <body>
 <div class="app">
@@ -33,13 +34,13 @@
         </div>
         <p class="muted small">Saturday, 2 January · Botswana time</p>
       </section>
-      <section class="card prep-card"><h2>Prepare your heart</h2><p>Choose a quiet time for Scripture and prayer. Bring your expectations before God, and choose a sustainable, safe way to participate.</p><ul class="checklist"><li>Set a daily reminder for prayer.</li><li>Keep a Bible and journal nearby.</li><li>Make space for fellowship and reflection.</li></ul><p class="safety">Fasting is personal. If you are pregnant, have a medical condition or take medication, consult your healthcare professional and adapt or choose a non-food fast.</p><button id="preview" class="primary" type="button">Preview Day 1 devotional</button></section>
+      <section class="card prep-card"><h2>Prepare your heart</h2><p>Choose a quiet time for Scripture and prayer. Bring your expectations before God, and choose a sustainable, safe way to participate.</p><ul class="checklist"><li>Set a daily reminder for prayer.</li><li>Keep a Bible nearby, or use the Bible tab.</li><li>Make space for fellowship and reflection.</li></ul><p class="safety">Fasting is personal. If you are pregnant, have a medical condition or take medication, consult your healthcare professional and adapt or choose a non-food fast.</p><button id="preview" class="primary" type="button">Preview Day 1 devotional</button></section>
     </div>
     <div id="daily" hidden>
       <section class="card daily-card">
         <div class="section-top"><span class="eyebrow accent" id="today-label">TODAY</span><span class="muted date" id="daily-date"></span></div>
         <div class="day-control"><label for="day">Day</label><div class="select-shell"><select id="day" aria-label="Select a day"></select><span aria-hidden="true">⌄</span></div><button id="actual-day" type="button" class="text-button">Today</button></div>
-        <p id="daily-week" class="week-caption"></p><h2 id="daily-title" class="daily-title"></h2><div class="scripture"><span class="small-label">SCRIPTURE READING</span><strong id="daily-reading"></strong><button id="read" class="text-button" type="button">Read devotional</button></div>
+        <p id="daily-week" class="week-caption"></p><h2 id="daily-title" class="daily-title"></h2><div class="scripture"><span class="small-label">SCRIPTURE READING</span><strong id="daily-reading"></strong><button id="daily-bible" class="text-button" type="button">Open Scripture</button> <button id="read" class="text-button" type="button">Read devotional</button></div>
         <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="daily-note"></p></div>
         <div class="points"><h3>Prayer points</h3><ol id="daily-points"></ol></div>
         <label class="completion"><input type="checkbox" id="completed"><span><strong>Completed Day</strong><small>Mark this day as complete</small></span></label>
@@ -54,7 +55,7 @@
     <div class="day-control devotional-control"><label for="dev-day">Choose a day</label><div class="select-shell"><select id="dev-day" aria-label="Select a devotional day"></select><span aria-hidden="true">⌄</span></div></div>
     <article class="card reflection">
       <div class="section-top"><span id="dev-kicker" class="eyebrow accent"></span><span id="dev-date" class="date muted"></span></div>
-      <p id="dev-week" class="week-caption"></p><h2 id="dev-title"></h2><p class="reference" id="dev-reading"></p>
+      <p id="dev-week" class="week-caption"></p><h2 id="dev-title"></h2><p class="reference" id="dev-reading"></p><button class="text-button" id="dev-bible" type="button">Open Scripture in Bible</button>
       <div class="reflection-body" id="dev-body"></div>
       <div class="closing"><span class="small-label">CLOSING PRAYER</span><p id="dev-prayer"></p></div>
       <div class="points"><h3>Prayer points</h3><ol id="dev-points"></ol></div>
@@ -67,7 +68,7 @@
     <div class="kids-hero"><div><p class="eyebrow">40 DAYS WITH JESUS</p><h1 id="kids-heading">Ignite Kids</h1><p>Discover God's love, one day at a time.</p></div><div class="kids-art" aria-hidden="true"><span>✦</span><b>♡</b><i>✧</i></div></div>
     <div class="day-control devotional-control"><label for="kids-day">Choose a day</label><div class="select-shell"><select id="kids-day"></select><span aria-hidden="true">⌄</span></div></div>
     <article class="card kids-card"><div class="section-top"><span id="kids-kicker" class="eyebrow"></span><span id="kids-date" class="date muted"></span></div><p id="kids-week" class="week-caption"></p><h2 id="kids-title"></h2>
-    <div class="kids-reading"><span class="small-label">READ TOGETHER</span><strong id="kids-reading"></strong></div>
+    <div class="kids-reading"><span class="small-label">READ TOGETHER</span><strong id="kids-reading"></strong><button id="kids-bible" class="text-button" type="button">Open Scripture</button></div>
     <p id="kids-body" class="kids-body"></p>
     <div class="kids-prayer"><h3>Let's pray</h3><p id="kids-prayer"></p></div>
     <div class="kids-challenge"><h3>Today's faith challenge</h3><p id="kids-challenge"></p></div>
@@ -75,6 +76,20 @@
     <section class="card kids-progress"><h2>My 40-day adventure</h2><div id="kids-stars" class="kids-stars" aria-hidden="true"></div><p id="kids-progress" aria-live="polite"></p></section>
     <section class="card safety-card"><h2>Grown-ups, join in!</h2><p>Read and pray together. Let children choose a short break from entertainment, games or other optional distractions. Children should eat their regular meals and drink water normally; this journey does not ask them to restrict food or fluids.</p></section>
     <div class="page-buttons"><button id="kids-prev" type="button" class="secondary">Previous day</button><button id="kids-next" type="button" class="primary">Next day</button></div>
+  </section>
+  <section id="bible" aria-labelledby="bible-heading" hidden>
+    <div class="page-heading"><p class="eyebrow accent">THE WORD OF GOD</p><h1 id="bible-heading">Bible</h1></div>
+    <section class="card bible-controls" aria-label="Choose Scripture">
+      <label for="bible-version">Translation</label>
+      <div class="select-shell"><select id="bible-version"><option value="KJV">KJV — King James Version</option><option value="NIV">NIV — New International Version</option><option value="AMP">AMP — Amplified Bible</option><option value="MSG">MSG — The Message</option><option value="TPT">TPT — The Passion Translation</option></select><span aria-hidden="true">⌄</span></div>
+      <div class="bible-picker"><div><label for="bible-book">Book</label><div class="select-shell"><select id="bible-book"></select><span aria-hidden="true">⌄</span></div></div><div><label for="bible-chapter">Chapter</label><div class="select-shell"><select id="bible-chapter"></select><span aria-hidden="true">⌄</span></div></div></div>
+      <form id="bible-search" class="bible-search"><label for="bible-reference" class="small-label">Go to a Scripture</label><div><input type="search" id="bible-reference" placeholder="e.g. Hebrews 2:10" autocomplete="off"><button type="submit" class="primary">Go</button></div><p id="bible-search-message" role="status" class="muted small"></p></form>
+      <button type="button" id="bible-today" class="secondary">Today's Scripture</button>
+    </section>
+    <section class="card bible-reader" id="kjv-reader" aria-labelledby="bible-chapter-title"><div class="section-top"><p class="eyebrow accent">KING JAMES VERSION</p><div class="font-controls" aria-label="Reading text size"><button type="button" id="bible-smaller" aria-label="Smaller text">A−</button><button type="button" id="bible-larger" aria-label="Larger text">A+</button></div></div><h2 id="bible-chapter-title"></h2><p id="bible-status" class="muted small" role="status"></p><div id="bible-verses" class="bible-verses"></div><div class="page-buttons"><button id="bible-prev" type="button" class="secondary">Previous chapter</button><button id="bible-next" type="button" class="primary">Next chapter</button></div></section>
+    <section class="card" id="online-reader" hidden><h2 id="bible-online-title"></h2><p id="bible-online-note">This translation is available online through YouVersion. Internet access is required.</p><a id="bible-online-link" class="primary bible-open" href="https://www.bible.com/" target="_blank" rel="noopener noreferrer">Read on YouVersion</a><p class="small muted">The modern translations are not stored in Ignite Hub.</p></section>
+    <section class="card"><h2>Read KJV offline</h2><p>Books you open are saved on this device when storage is available. Download all 66 books once for offline reading. This is optional and uses several MB of data.</p><button id="bible-download" type="button" class="primary bible-open">Download entire KJV</button><p id="bible-offline-status" class="small muted" role="status"></p></section>
+    <p class="muted small">KJV is the public-domain King James text. Digital edition: <a href="https://github.com/aruljohn/Bible-kjv" target="_blank" rel="noopener noreferrer">Arul John Bible-kjv</a> · <a href="./bible-license.txt" target="_blank" rel="noopener noreferrer">source license</a>. Other versions open on YouVersion.</p>
   </section>
   <section id="steps" aria-labelledby="steps-heading" hidden>
     <div class="page-heading"><p class="eyebrow accent">GROW TOGETHER</p><h1 id="steps-heading">Next Steps</h1><p>Find your next step in the Ignite Church family.</p></div>
@@ -101,6 +116,7 @@
 <nav class="bottom-nav" aria-label="Main navigation">
 <button type="button" data-tab="today" aria-current="page"><span class="nav-icon nav-today" aria-hidden="true"></span><span>Today</span></button>
 <button type="button" data-tab="devotional"><span class="nav-icon nav-book" aria-hidden="true"></span><span>Devotional</span></button>
+<button type="button" data-tab="bible"><span class="nav-icon nav-bible" aria-hidden="true">✝</span><span>Bible</span></button>
 <button type="button" data-tab="kids"><span class="nav-icon nav-kids" aria-hidden="true">✦</span><span>Kids</span></button>
 <button type="button" data-tab="steps"><span class="nav-icon nav-steps" aria-hidden="true"></span><span>Next Steps</span></button>
 </nav>
