@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Ignite Hub \u2013 40 Days of Prayer & Fasting",
+  "name": "Ignite Hub – 40 Days of Prayer & Fasting",
   "short_name": "Ignite Hub",
-  "description": "Daily prayer and fasting companion for Ignite Church Francistown.",
+  "description": "A prayer, devotional and worship companion hosted by Ignite Church Francistown.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

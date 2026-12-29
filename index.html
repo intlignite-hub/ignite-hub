@@ -2,17 +2,17 @@
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14283e"><meta name="description" content="Ignite Church Francistown — 40 days of prayer and fasting, 2 January to 10 February 2027.">
+<meta name="theme-color" content="#14283e"><meta name="description" content="Ignite Hub — a prayer, devotional and worship companion hosted by Ignite Church Francistown. 40-day journey: 2 January to 10 February 2027.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
-<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v4.css">
-<script src="./app-v5.js" defer></script>
+<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v6.css">
+<script src="./app-v6.js" defer></script>
 <script src="./bible.js" defer></script>
 </head>
 <body>
 <div class="app">
 <header class="masthead">
-  <div class="brand"><strong>IGNITE HUB</strong><span>CHURCH FRANCISTOWN</span></div>
+  <div class="brand"><strong>IGNITE HUB</strong><span>PRAYER · DEVOTION · WORSHIP</span></div>
   <button id="theme" class="theme" type="button" aria-label="Switch to dark mode"><span aria-hidden="true">◐</span> <span id="themeText">Dark</span></button>
 </header>
 <main id="main" tabindex="-1">
@@ -42,13 +42,13 @@
         <div class="day-control"><label for="day">Day</label><div class="select-shell"><select id="day" aria-label="Select a day"></select><span aria-hidden="true">⌄</span></div><button id="actual-day" type="button" class="text-button">Today</button></div>
         <p id="daily-week" class="week-caption"></p><h2 id="daily-title" class="daily-title"></h2><div class="scripture"><span class="small-label">SCRIPTURE READING</span><strong id="daily-reading"></strong><button id="daily-bible" class="text-button" type="button">Open Scripture</button> <button id="read" class="text-button" type="button">Read devotional</button></div>
         <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="daily-note"></p></div>
-        <div class="points"><h3>Prayer points</h3><ol id="daily-points"></ol></div>
+        <div class="points"><h3>Prayer points</h3><ol id="daily-points"></ol><button type="button" class="secondary share-trigger" data-share="prayers"><span aria-hidden="true">↗</span> Share prayer points</button></div>
         <label class="completion"><input type="checkbox" id="completed"><span><strong>Completed Day</strong><small>Mark this day as complete</small></span></label>
       </section>
     </div>
-    <section class="card progress-card"><div class="section-top"><h2>Your journey</h2><span class="muted small" id="progress-percent">0%</span></div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" aria-label="Days completed"><div id="progress-fill"></div></div><p id="progress-label">0 of 40 days completed</p><p class="muted small">Progress stays on this device.</p></section>
+    <section class="card worship-entry"><h2>Worship</h2><p>Spend time in His presence through worship.</p><button id="today-worship" class="secondary" type="button">Explore worship</button></section><section class="card progress-card"><div class="section-top"><h2>Your journey</h2><span class="muted small" id="progress-percent">0%</span></div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" aria-label="Days completed"><div id="progress-fill"></div></div><p id="progress-label">0 of 40 days completed</p><p class="muted small">Progress stays on this device.</p></section>
     <section class="card roadmap"><h2>Explore the 40-day journey</h2><div id="week-list"></div></section>
-    <section class="church-photo"><img src="./ignite-church.webp" alt="A minister speaking at Ignite Church" loading="lazy" width="480" height="640"><div><h2>Ignite Church Francistown</h2><p>Join us as we seek God together.</p><button id="connect" class="secondary" type="button">Get connected</button></div></section>
+    <section class="church-photo"><img src="./ignite-church.webp" alt="A minister speaking at Ignite Church" loading="lazy" width="480" height="640"><div><h2>Hosted by Ignite Church Francistown</h2><p>Everyone is welcome on this journey.</p><button id="connect" class="secondary" type="button">Get connected</button></div></section>
   </section>
   <section id="devotional" aria-labelledby="dev-heading" hidden>
     <div class="page-heading"><p class="eyebrow accent">DAILY REFLECTION</p><h1 id="dev-heading">Devotional</h1></div>
@@ -57,8 +57,8 @@
       <div class="section-top"><span id="dev-kicker" class="eyebrow accent"></span><span id="dev-date" class="date muted"></span></div>
       <p id="dev-week" class="week-caption"></p><h2 id="dev-title"></h2><p class="reference" id="dev-reading"></p><button class="text-button" id="dev-bible" type="button">Open Scripture in Bible</button>
       <div class="reflection-body" id="dev-body"></div>
-      <div class="closing"><span class="small-label">CLOSING PRAYER</span><p id="dev-prayer"></p></div>
-      <div class="points"><h3>Prayer points</h3><ol id="dev-points"></ol></div>
+      <div class="closing"><span class="small-label">CLOSING PRAYER</span><p id="dev-prayer"></p></div><button type="button" class="secondary share-trigger" data-share="devotional"><span aria-hidden="true">↗</span> Share devotional</button>
+      <div class="points"><h3>Prayer points</h3><ol id="dev-points"></ol><button type="button" class="secondary share-trigger" data-share="prayers"><span aria-hidden="true">↗</span> Share prayer points</button></div>
       <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="dev-note"></p></div>
     </article>
     
@@ -72,8 +72,8 @@
     <p id="kids-body" class="kids-body"></p>
     <div class="kids-prayer"><h3>Let's pray</h3><p id="kids-prayer"></p></div>
     <div class="kids-challenge"><h3>Today's faith challenge</h3><p id="kids-challenge"></p></div>
-    <label class="completion"><input type="checkbox" id="kids-completed"><span><strong>I joined in today!</strong><small>Celebrate spending time with Jesus.</small></span></label></article>
-    <section class="card kids-progress"><h2>My 40-day adventure</h2><div id="kids-stars" class="kids-stars" aria-hidden="true"></div><p id="kids-progress" aria-live="polite"></p></section>
+    <button type="button" class="secondary share-trigger" data-share="kids"><span aria-hidden="true">↗</span> Share kids devotional</button><label class="completion"><input type="checkbox" id="kids-completed"><span><strong>I joined in today!</strong><small>Celebrate spending time with Jesus.</small></span></label></article>
+    <section class="card kids-worship"><h2>Sing &amp; worship together</h2><p>Choose a worship song with a grown-up and sing to Jesus.</p><button class="secondary" id="kids-worship" type="button">Explore kids worship</button></section><section class="card kids-progress"><h2>My 40-day adventure</h2><div id="kids-stars" class="kids-stars" aria-hidden="true"></div><p id="kids-progress" aria-live="polite"></p></section>
     <section class="card safety-card"><h2>Grown-ups, join in!</h2><p>Read and pray together. Let children choose a short break from entertainment, games or other optional distractions. Children should eat their regular meals and drink water normally; this journey does not ask them to restrict food or fluids.</p></section>
     <div class="page-buttons"><button id="kids-prev" type="button" class="secondary">Previous day</button><button id="kids-next" type="button" class="primary">Next day</button></div>
   </section>
@@ -91,6 +91,21 @@
     <section class="card"><h2>Read KJV offline</h2><p>Books you open are saved on this device when storage is available. Download all 66 books once for offline reading. This is optional and uses several MB of data.</p><button id="bible-download" type="button" class="primary bible-open">Download entire KJV</button><p id="bible-offline-status" class="small muted" role="status"></p></section>
     <p class="muted small">KJV is the public-domain King James text. Digital edition: <a href="https://github.com/aruljohn/Bible-kjv" target="_blank" rel="noopener noreferrer">Arul John Bible-kjv</a> · <a href="./bible-license.txt" target="_blank" rel="noopener noreferrer">source license</a>. Other versions open on YouVersion.</p>
   </section>
+  <section id="worship" aria-labelledby="worship-heading" hidden>
+  <div class="page-heading"><p class="eyebrow accent">WORSHIP &amp; FELLOWSHIP</p><h1 id="worship-heading">Worship</h1><p>Make time to minister to the Lord in worship alongside your daily prayer and Scripture.</p></div>
+  <p class="muted small worship-note">These links open YouTube. Internet access is required and video may use mobile data.</p>
+  <div class="action-list"><a class="card action music-link" href="https://www.youtube.com/watch?v=eb16bSTFW1s" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Apostle Grace Lubega &amp; Phaneroo Choir</strong><small>Worship session</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/channel/UCbertc-gMbkkHuSmg0qwnxw/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Bethel Music</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/channel/UCSf-NCzjwcnXErUBW_qeFvA/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Elevation Worship</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/channel/UCaFIYWW2dzu528ljsOOQvmA/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Steffany Gretzinger</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/channel/UCu-rO0kN-fbuGKTllbuEvZw/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Jesus Image</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/channel/UCqqbmWDd5eOvHZm5hsMzJfg/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>John Wilds</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a></div>
+  <h2 class="support-heading" id="worship-kids-heading" tabindex="-1">Kids worship</h2>
+  <p class="muted small">Sing, move and worship Jesus together. A grown-up should choose and supervise videos.</p>
+  <div class="action-list"><a class="card action music-link" href="https://www.youtube.com/watch?v=ZxVadCcRfoI" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Bethel Music Kids</strong><small>This Is Amazing Grace · Come Alive</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/watch?v=pU6iA73PEoo" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Jesus Culture songs for kids</strong><small>Never Gonna Stop! · RezKids motions</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/watch?v=nrNfjx8whs0" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Jesus Culture songs for kids</strong><small>Freedom · Cornerstone Kids Worship</small></span><span class="action-link">YouTube ↗</span></a></div>
+</section>
   <section id="steps" aria-labelledby="steps-heading" hidden>
     <div class="page-heading"><p class="eyebrow accent">GROW TOGETHER</p><h1 id="steps-heading">Next Steps</h1><p>Find your next step in the Ignite Church family.</p></div>
     <div class="action-list">
@@ -112,12 +127,21 @@
     <section class="card safety-card"><h2>Fast safely</h2><p>If you have a medical condition, take medication, or are pregnant, speak to your healthcare professional. Adapt your fasting practice safely or choose to give up a non-food distraction. Do not change prescribed medication for a fast.</p></section>
     <section class="card installation"><h2>Keep the journey close</h2><p>Install this app from your browser's menu using Add to Home Screen or Install app. Once downloaded, the daily readings are available offline.</p><button id="install" class="primary" hidden type="button">Install app</button></section>
   </section>
-  <p id="notice" class="notice" role="status" hidden></p>
+  <dialog id="share-dialog" class="share-dialog" aria-labelledby="share-title">
+  <div class="section-top"><h2 id="share-title">Share</h2><button id="share-close" class="secondary" type="button" aria-label="Close sharing">✕</button></div>
+  <p class="muted small">Choose where to share the selected day's reading.</p>
+  <label for="share-preview" class="small-label">MESSAGE</label>
+  <textarea id="share-preview" readonly rows="7"></textarea>
+  <div class="share-options"><a id="share-whatsapp" class="primary" href="https://wa.me/" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a><button id="share-native" class="secondary" type="button">Share with someone</button><button id="share-copy" class="secondary" type="button">Copy text</button></div>
+  <p id="share-status" class="muted small" role="status"></p>
+</dialog>
+<p id="notice" class="notice" role="status" hidden></p>
 </main>
 <nav class="bottom-nav" aria-label="Main navigation">
 <button type="button" data-tab="today" aria-current="page"><span class="nav-icon nav-today" aria-hidden="true"></span><span>Today</span></button>
 <button type="button" data-tab="devotional"><span class="nav-icon nav-book" aria-hidden="true"></span><span>Devotional</span></button>
 <button type="button" data-tab="bible"><span class="nav-icon nav-bible" aria-hidden="true">✝</span><span>Bible</span></button>
+<button type="button" data-tab="worship"><span class="nav-icon nav-worship" aria-hidden="true">♫</span><span>Worship</span></button>
 <button type="button" data-tab="kids"><span class="nav-icon nav-kids" aria-hidden="true">✦</span><span>Kids</span></button>
 <button type="button" data-tab="steps"><span class="nav-icon nav-steps" aria-hidden="true"></span><span>Next Steps</span></button>
 </nav>
