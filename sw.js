@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='ignite-hub-2027-v2-bible';
+const CACHE='ignite-hub-2027-v3-connect';
 const ASSETS=['./','./index.html','./styles-v4.css','./app-v4.js','./bible.js','./bible-license.txt','./ignite-church.webp','./content.json','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('ignite-40-days-')||k.startsWith('ignite-hub-2027-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
