@@ -5,9 +5,9 @@
 <meta name="theme-color" content="#14283e"><meta name="description" content="Ignite Hub — a prayer, devotional and worship companion hosted by Ignite Church Francistown. 40-day journey: 2 January to 10 February 2027.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
-<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v7.css">
-<script src="./app-v7.js" defer></script>
-<script src="./bible-v7.js" defer></script>
+<title>Ignite Hub | 40 Days of Prayer &amp; Fasting</title><link rel="stylesheet" href="./styles-v8.css">
+<script src="./app-v8.js" defer></script>
+<script src="./bible-v8.js" defer></script>
 </head>
 <body>
 <div class="app">
@@ -41,7 +41,7 @@
         <div class="section-top"><span class="eyebrow accent" id="today-label">TODAY</span><span class="muted date" id="daily-date"></span></div>
         <div class="day-control"><label for="day">Day</label><div class="select-shell"><select id="day" aria-label="Select a day"></select><span aria-hidden="true">⌄</span></div><button id="actual-day" type="button" class="text-button">Today</button></div>
         <p id="daily-week" class="week-caption"></p><h2 id="daily-title" class="daily-title"></h2><div class="scripture"><span class="small-label">SCRIPTURE READING</span><strong id="daily-reading"></strong><button id="daily-bible" class="text-button" type="button">Open Scripture</button> <button id="read" class="text-button" type="button">Read devotional</button></div>
-        <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="daily-note"></p></div>
+        <section class="supporting-scriptures" aria-labelledby="daily-refs-title" id="daily-refs" hidden><h3 id="daily-refs-title">Further reading</h3><div id="daily-refs-list" class="scripture-links"></div></section><div class="fasting"><span class="small-label">FASTING NOTE</span><p id="daily-note"></p></div>
         <div class="points"><h3>Prayer points</h3><ol id="daily-points"></ol><button type="button" class="secondary share-trigger" data-share="prayers"><span aria-hidden="true">↗</span> Share prayer points</button></div>
         <label class="completion"><input type="checkbox" id="completed"><span><strong>Completed Day</strong><small>Mark this day as complete</small></span></label>
       </section>
@@ -56,7 +56,7 @@
     <article class="card reflection">
       <div class="section-top"><span id="dev-kicker" class="eyebrow accent"></span><span id="dev-date" class="date muted"></span></div>
       <p id="dev-week" class="week-caption"></p><h2 id="dev-title"></h2><p class="reference" id="dev-reading"></p><button class="text-button" id="dev-bible" type="button">Open Scripture in Bible</button>
-      <div class="reflection-body" id="dev-body"></div>
+      <div class="reflection-body" id="dev-body"></div><section class="supporting-scriptures" aria-labelledby="dev-refs-title" id="dev-refs" hidden><h3 id="dev-refs-title">Further reading</h3><div id="dev-refs-list" class="scripture-links"></div></section>
       <div class="closing"><span class="small-label">CLOSING PRAYER</span><p id="dev-prayer"></p></div><button type="button" class="secondary share-trigger" data-share="devotional"><span aria-hidden="true">↗</span> Share devotional</button>
       <div class="points"><h3>Prayer points</h3><ol id="dev-points"></ol><button type="button" class="secondary share-trigger" data-share="prayers"><span aria-hidden="true">↗</span> Share prayer points</button></div>
       <div class="fasting"><span class="small-label">FASTING NOTE</span><p id="dev-note"></p></div>
@@ -70,7 +70,7 @@
     <div class="day-control devotional-control"><label for="kids-day">Choose a day</label><div class="select-shell"><select id="kids-day"></select><span aria-hidden="true">⌄</span></div></div>
     <article class="card kids-card"><div class="section-top"><span id="kids-kicker" class="eyebrow"></span><span id="kids-date" class="date muted"></span></div><p id="kids-week" class="week-caption"></p><h2 id="kids-title"></h2>
     <div class="kids-reading"><span class="small-label">READ TOGETHER</span><strong id="kids-reading"></strong><button id="kids-bible" class="text-button" type="button">Open Scripture</button></div>
-    <p id="kids-body" class="kids-body"></p>
+    <p id="kids-body" class="kids-body"></p><section class="supporting-scriptures kids-supporting" aria-labelledby="kids-refs-title" id="kids-refs" hidden><h3 id="kids-refs-title">More Bible verses</h3><div id="kids-refs-list" class="scripture-links"></div></section>
     <div class="kids-prayer"><h3>Let's pray</h3><p id="kids-prayer"></p></div>
     <div class="kids-challenge"><h3>Today's faith challenge</h3><p id="kids-challenge"></p></div>
     <button type="button" class="secondary share-trigger" data-share="kids"><span aria-hidden="true">↗</span> Share kids devotional</button><label class="completion"><input type="checkbox" id="kids-completed"><span><strong>I joined in today!</strong><small>Celebrate spending time with Jesus.</small></span></label></article>
@@ -101,6 +101,10 @@
 <a class="card action music-link" href="https://www.youtube.com/channel/UCaFIYWW2dzu528ljsOOQvmA/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Steffany Gretzinger</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a>
 <a class="card action music-link" href="https://www.youtube.com/channel/UCu-rO0kN-fbuGKTllbuEvZw/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Jesus Image</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a>
 <a class="card action music-link" href="https://www.youtube.com/channel/UCqqbmWDd5eOvHZm5hsMzJfg/videos" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>John Wilds</strong><small>Worship videos</small></span><span class="action-link">YouTube ↗</span></a></div>
+  <div class="action-list"><a class="card action music-link" href="https://www.youtube.com/watch?v=G46TSPpwAL0" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Theophilus Sunday</strong><small>I Speak Spirit</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/watch?v=frtZ4XfoXxM" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Sinach</strong><small>I Know Who I Am</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/watch?v=28ErbUoG2Jw" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Sunmisola Agbebi</strong><small>My Daddy My Daddy</small></span><span class="action-link">YouTube ↗</span></a>
+<a class="card action music-link" href="https://www.youtube.com/watch?v=6riukzIFn7E" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Dunsin Oyekan</strong><small>Ogo ft. Theophilus Sunday</small></span><span class="action-link">YouTube ↗</span></a></div>
   <h2 class="support-heading" id="worship-kids-heading" tabindex="-1">Kids worship</h2>
   <p class="muted small">Sing, move and worship Jesus together. A grown-up should choose and supervise videos.</p>
   <div class="action-list"><a class="card action music-link" href="https://www.youtube.com/watch?v=ZxVadCcRfoI" target="_blank" rel="noopener noreferrer"><span class="action-icon" aria-hidden="true">♫</span><span><strong>Bethel Music Kids</strong><small>This Is Amazing Grace · Come Alive</small></span><span class="action-link">YouTube ↗</span></a>

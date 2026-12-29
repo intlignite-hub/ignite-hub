@@ -23,13 +23,22 @@
         "title": "This Is Amazing Grace",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
-      }
+      },
+      "supportingScriptures": [
+        "Colossians 3:23",
+        "Psalm 100:2"
+      ]
     },
     "worship": {
       "title": "Have It All",
       "artist": "Bethel Music",
       "url": "https://www.youtube.com/watch?v=Ni1gysspGns"
-    }
+    },
+    "supportingScriptures": [
+      "1 Corinthians 6:19–20",
+      "Psalm 139:23–24",
+      "2 Corinthians 5:14–15"
+    ]
   },
   {
     "day": 2,
@@ -55,13 +64,22 @@
         "title": "Chasing You",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 22:37",
+        "Psalm 84:10"
+      ]
     },
     "worship": {
       "title": "You Are My One Thing",
       "artist": "Bethel Music • Hannah McClure",
       "url": "https://www.youtube.com/watch?v=lHptBGS_tAo"
-    }
+    },
+    "supportingScriptures": [
+      "Psalm 84:1–2",
+      "Luke 10:39–42",
+      "Philippians 3:8–10"
+    ]
   },
   {
     "day": 3,
@@ -87,13 +105,22 @@
         "title": "Deep Cries Out",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=1gFwpOjF-5o"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 5:6",
+        "John 7:37"
+      ]
     },
     "worship": {
-      "title": "I Want Jesus",
-      "artist": "John Wilds • Bethel Music",
-      "url": "https://www.youtube.com/watch?v=pwDrb8hT3Fk"
-    }
+      "title": "I Will Stay",
+      "artist": "Dunsin Oyekan",
+      "url": "https://www.youtube.com/watch?v=h3g7_kcIpLY"
+    },
+    "supportingScriptures": [
+      "Psalm 42:1–2",
+      "Matthew 5:6",
+      "John 7:37–39"
+    ]
   },
   {
     "day": 4,
@@ -119,13 +146,22 @@
         "title": "One Thing Remains",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
-      }
+      },
+      "supportingScriptures": [
+        "1 John 4:19",
+        "Mark 12:30"
+      ]
     },
     "worship": {
       "title": "No One Ever Cared for Me Like Jesus",
       "artist": "Steffany Gretzinger",
       "url": "https://www.youtube.com/watch?v=wapXZkU-jFM"
-    }
+    },
+    "supportingScriptures": [
+      "Jeremiah 2:2",
+      "Matthew 22:37–38",
+      "1 John 4:19"
+    ]
   },
   {
     "day": 5,
@@ -151,13 +187,22 @@
         "title": "Chasing You",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
-      }
+      },
+      "supportingScriptures": [
+        "John 15:9",
+        "Colossians 2:7"
+      ]
     },
     "worship": {
-      "title": "King of My Heart",
-      "artist": "Steffany Gretzinger & Jeremy Riddle",
-      "url": "https://www.youtube.com/watch?v=pomqj7acJc4"
-    }
+      "title": "Banquet",
+      "artist": "Theophilus Sunday",
+      "url": "https://www.youtube.com/watch?v=ABFh9nuH7KU"
+    },
+    "supportingScriptures": [
+      "Colossians 2:6–7",
+      "John 15:9–10",
+      "Galatians 2:20"
+    ]
   },
   {
     "day": 6,
@@ -183,13 +228,22 @@
         "title": "You Make Me Brave",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 6:6",
+        "Psalm 56:3"
+      ]
     },
     "worship": {
       "title": "Defender",
       "artist": "Steffany Gretzinger",
       "url": "https://www.youtube.com/watch?v=MJ9cov1lk64"
-    }
+    },
+    "supportingScriptures": [
+      "Psalm 27:5",
+      "Matthew 6:6",
+      "Hebrews 4:16"
+    ]
   },
   {
     "day": 7,
@@ -215,13 +269,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "1 Corinthians 3:16",
+        "John 14:27"
+      ]
     },
     "worship": {
       "title": "Here As In Heaven",
       "artist": "Elevation Worship",
       "url": "https://www.youtube.com/watch?v=uxTc98K9OeU"
-    }
+    },
+    "supportingScriptures": [
+      "John 1:14",
+      "1 Corinthians 3:16",
+      "Ephesians 3:16–19"
+    ]
   },
   {
     "day": 8,
@@ -247,13 +310,22 @@
         "title": "This Is Amazing Grace",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
-      }
+      },
+      "supportingScriptures": [
+        "John 1:12",
+        "Romans 8:16"
+      ]
     },
     "worship": {
-      "title": "The Lamb (Alleluia)",
-      "artist": "John Wilds • Bethel Music",
-      "url": "https://www.youtube.com/watch?v=mFWQaDr11Ac"
-    }
+      "title": "Ogo",
+      "artist": "Dunsin Oyekan ft. Theophilus Sunday",
+      "url": "https://www.youtube.com/watch?v=6riukzIFn7E"
+    },
+    "supportingScriptures": [
+      "Romans 8:29–30",
+      "John 17:22–23",
+      "2 Corinthians 3:18"
+    ]
   },
   {
     "day": 9,
@@ -279,13 +351,22 @@
         "title": "One Thing Remains",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
-      }
+      },
+      "supportingScriptures": [
+        "1 John 3:1",
+        "Ephesians 2:19"
+      ]
     },
     "worship": {
-      "title": "Out of Hiding",
-      "artist": "Steffany Gretzinger",
-      "url": "https://www.youtube.com/watch?v=XFkDqQtfs0w"
-    }
+      "title": "I Know Who I Am",
+      "artist": "Sinach",
+      "url": "https://www.youtube.com/watch?v=frtZ4XfoXxM"
+    },
+    "supportingScriptures": [
+      "1 Peter 1:23",
+      "James 1:18",
+      "1 John 3:1–2"
+    ]
   },
   {
     "day": 10,
@@ -311,13 +392,22 @@
         "title": "You Make Me Brave",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
-      }
+      },
+      "supportingScriptures": [
+        "Psalm 56:3",
+        "Galatians 4:6"
+      ]
     },
     "worship": {
-      "title": "No Longer Slaves",
-      "artist": "Bethel Music • Jonathan & Melissa Helser",
-      "url": "https://www.youtube.com/watch?v=XxkNj5hcy5E"
-    }
+      "title": "My Daddy My Daddy",
+      "artist": "Sunmisola Agbebi & Lawrence Oyor",
+      "url": "https://www.youtube.com/watch?v=28ErbUoG2Jw"
+    },
+    "supportingScriptures": [
+      "Galatians 4:4–7",
+      "John 14:16–18",
+      "Ephesians 2:18"
+    ]
   },
   {
     "day": 11,
@@ -343,13 +433,22 @@
         "title": "One Thing Remains",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
-      }
+      },
+      "supportingScriptures": [
+        "John 3:16",
+        "Romans 8:39"
+      ]
     },
     "worship": {
       "title": "Pieces",
       "artist": "Steffany Gretzinger",
       "url": "https://www.youtube.com/watch?v=fI9aqfmVmPc"
-    }
+    },
+    "supportingScriptures": [
+      "Romans 8:1",
+      "Ephesians 2:4–10",
+      "Zephaniah 3:17"
+    ]
   },
   {
     "day": 12,
@@ -375,13 +474,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "Galatians 3:26",
+        "Ephesians 4:2"
+      ]
     },
     "worship": {
       "title": "Homecoming",
       "artist": "Bethel Music • Bethany Wohrle",
       "url": "https://www.youtube.com/watch?v=9viFnjFyNvY"
-    }
+    },
+    "supportingScriptures": [
+      "Romans 8:17",
+      "Ephesians 1:11–14",
+      "1 Peter 1:3–5"
+    ]
   },
   {
     "day": 13,
@@ -407,13 +515,22 @@
         "title": "Deep Cries Out",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=1gFwpOjF-5o"
-      }
+      },
+      "supportingScriptures": [
+        "Romans 15:13",
+        "Philippians 4:13"
+      ]
     },
     "worship": {
       "title": "So Si Nze Naye Kristo Munze",
       "artist": "Phaneroo Choir",
       "url": "https://www.youtube.com/watch?v=IPGQJ_wyZcU"
-    }
+    },
+    "supportingScriptures": [
+      "Galatians 2:20",
+      "John 14:20",
+      "Ephesians 3:17–19"
+    ]
   },
   {
     "day": 14,
@@ -439,13 +556,22 @@
         "title": "Breaking Through",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
-      }
+      },
+      "supportingScriptures": [
+        "Luke 2:52",
+        "2 Peter 3:18"
+      ]
     },
     "worship": {
-      "title": "The Narrow Way",
-      "artist": "Steffany Gretzinger",
-      "url": "https://www.youtube.com/watch?v=ob2Wxc4pgyE"
-    }
+      "title": "Father of Spirits",
+      "artist": "Theophilus Sunday",
+      "url": "https://www.youtube.com/watch?v=4N-T2OzVNIU"
+    },
+    "supportingScriptures": [
+      "Ephesians 4:13–15",
+      "Hebrews 5:12–14",
+      "Colossians 1:9–10"
+    ]
   },
   {
     "day": 15,
@@ -471,13 +597,22 @@
         "title": "Chasing You",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
-      }
+      },
+      "supportingScriptures": [
+        "Proverbs 4:23",
+        "Psalm 51:10"
+      ]
     },
     "worship": {
       "title": "Strip It All Away",
       "artist": "John Wilds",
       "url": "https://www.youtube.com/watch?v=fUVXbIOKoG8"
-    }
+    },
+    "supportingScriptures": [
+      "Proverbs 4:23",
+      "Matthew 5:8",
+      "Psalm 86:11"
+    ]
   },
   {
     "day": 16,
@@ -503,13 +638,22 @@
         "title": "This Is Amazing Grace",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
-      }
+      },
+      "supportingScriptures": [
+        "1 John 1:9",
+        "Psalm 103:12"
+      ]
     },
     "worship": {
       "title": "O Come to the Altar",
       "artist": "Elevation Worship",
       "url": "https://www.youtube.com/watch?v=rYQ5yXCc_CA"
-    }
+    },
+    "supportingScriptures": [
+      "Ezekiel 36:26–27",
+      "1 John 1:9",
+      "Hebrews 10:22"
+    ]
   },
   {
     "day": 17,
@@ -535,13 +679,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "Philippians 4:8",
+        "Psalm 119:105"
+      ]
     },
     "worship": {
-      "title": "Give Me Faith",
-      "artist": "Elevation Worship",
-      "url": "https://www.youtube.com/watch?v=n_Voi3JM8ZA"
-    }
+      "title": "I Speak Spirit",
+      "artist": "Theophilus Sunday",
+      "url": "https://www.youtube.com/watch?v=G46TSPpwAL0"
+    },
+    "supportingScriptures": [
+      "Romans 12:2",
+      "2 Corinthians 10:4–5",
+      "Philippians 4:8"
+    ]
   },
   {
     "day": 18,
@@ -567,13 +720,22 @@
         "title": "Freedom",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=IrgViuuyYAQ"
-      }
+      },
+      "supportingScriptures": [
+        "Ephesians 4:32",
+        "Matthew 5:9"
+      ]
     },
     "worship": {
       "title": "Thank You Jesus",
       "artist": "Jesus Image",
       "url": "https://www.youtube.com/watch?v=Q6QSGjcAfxg"
-    }
+    },
+    "supportingScriptures": [
+      "Ephesians 4:31–32",
+      "Matthew 6:14–15",
+      "Romans 12:17–21"
+    ]
   },
   {
     "day": 19,
@@ -599,13 +761,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "John 15:5",
+        "1 Corinthians 13:4"
+      ]
     },
     "worship": {
       "title": "God I Look to You",
       "artist": "Jenn Johnson • Bethel",
       "url": "https://www.youtube.com/watch?v=8lFdq2Yts3Q"
-    }
+    },
+    "supportingScriptures": [
+      "John 15:5",
+      "Romans 8:5–6",
+      "Colossians 1:10"
+    ]
   },
   {
     "day": 20,
@@ -631,13 +802,22 @@
         "title": "Chasing You",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
-      }
+      },
+      "supportingScriptures": [
+        "Ephesians 4:15",
+        "1 Peter 2:21"
+      ]
     },
     "worship": {
-      "title": "Available",
-      "artist": "Elevation Worship",
-      "url": "https://www.youtube.com/watch?v=mTSQun6B66E"
-    }
+      "title": "More Than a Song",
+      "artist": "Dunsin Oyekan",
+      "url": "https://www.youtube.com/watch?v=UkTYkRj4K90"
+    },
+    "supportingScriptures": [
+      "Romans 8:29",
+      "Philippians 2:5–8",
+      "Ephesians 4:15"
+    ]
   },
   {
     "day": 21,
@@ -663,13 +843,22 @@
         "title": "Breaking Through",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
-      }
+      },
+      "supportingScriptures": [
+        "Romans 12:2",
+        "Philippians 1:6"
+      ]
     },
     "worship": {
-      "title": "Yeshua",
-      "artist": "Jesus Image",
-      "url": "https://www.youtube.com/watch?v=ivUb1K0B0zE"
-    }
+      "title": "The Glory Song",
+      "artist": "Dunsin Oyekan",
+      "url": "https://www.youtube.com/watch?v=fcO3FjVnFk4"
+    },
+    "supportingScriptures": [
+      "Colossians 3:1–4",
+      "Romans 8:11",
+      "Philippians 1:6"
+    ]
   },
   {
     "day": 22,
@@ -695,13 +884,22 @@
         "title": "One Thing Remains",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
-      }
+      },
+      "supportingScriptures": [
+        "Deuteronomy 6:5–7",
+        "Psalm 133:1"
+      ]
     },
     "worship": {
       "title": "The Blessing",
       "artist": "Kari Jobe, Cody Carnes & Elevation Worship",
       "url": "https://www.youtube.com/watch?v=gcZ_chRtwLI"
-    }
+    },
+    "supportingScriptures": [
+      "Psalm 127:1",
+      "Deuteronomy 6:6–7",
+      "Acts 16:31–34"
+    ]
   },
   {
     "day": 23,
@@ -727,13 +925,22 @@
         "title": "This Is Amazing Grace",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=ZxVadCcRfoI"
-      }
+      },
+      "supportingScriptures": [
+        "1 Corinthians 13:4",
+        "John 13:34"
+      ]
     },
     "worship": {
       "title": "Build My Life",
       "artist": "Bethel Music • Pat Barrett",
       "url": "https://www.youtube.com/watch?v=sOO7YDSnlkQ"
-    }
+    },
+    "supportingScriptures": [
+      "1 Corinthians 13:4–7",
+      "Colossians 3:12–14",
+      "Ecclesiastes 4:9–12"
+    ]
   },
   {
     "day": 24,
@@ -759,13 +966,22 @@
         "title": "You Make Me Brave",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
-      }
+      },
+      "supportingScriptures": [
+        "Proverbs 15:1",
+        "James 1:19"
+      ]
     },
     "worship": {
-      "title": "Trust In God",
-      "artist": "Elevation Worship",
-      "url": "https://www.youtube.com/watch?v=QS04WbSnxok"
-    }
+      "title": "Aileyipada",
+      "artist": "Sunmisola Agbebi",
+      "url": "https://www.youtube.com/watch?v=VmE_CQCjc5w"
+    },
+    "supportingScriptures": [
+      "Psalm 133:1",
+      "James 1:5",
+      "Proverbs 15:1"
+    ]
   },
   {
     "day": 25,
@@ -791,13 +1007,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "Mark 10:14",
+        "Psalm 127:3"
+      ]
     },
     "worship": {
       "title": "You Make Me Brave",
       "artist": "Bethel Music • Amanda Cook",
       "url": "https://www.youtube.com/watch?v=6Hi-VMxT6fc"
-    }
+    },
+    "supportingScriptures": [
+      "Mark 10:13–16",
+      "Psalm 127:3",
+      "Ephesians 6:4"
+    ]
   },
   {
     "day": 26,
@@ -823,13 +1048,22 @@
         "title": "Never Gonna Stop Singing",
         "artist": "Jesus Culture song • RezKids",
         "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
-      }
+      },
+      "supportingScriptures": [
+        "1 Timothy 4:12",
+        "Psalm 145:4"
+      ]
     },
     "worship": {
       "title": "Same God",
       "artist": "Elevation Worship",
       "url": "https://www.youtube.com/watch?v=7UuM3X4VToI"
-    }
+    },
+    "supportingScriptures": [
+      "Deuteronomy 4:9",
+      "1 Timothy 4:12",
+      "Joel 2:28–29"
+    ]
   },
   {
     "day": 27,
@@ -855,13 +1089,22 @@
         "title": "Freedom",
         "artist": "Jesus Culture song • Cornerstone Kids",
         "url": "https://www.youtube.com/watch?v=nrNfjx8whs0"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 5:9",
+        "Romans 12:18"
+      ]
     },
     "worship": {
-      "title": "Do It Again",
-      "artist": "Elevation Worship",
-      "url": "https://www.youtube.com/watch?v=ZOBIPb-6PTc"
-    }
+      "title": "Koseunti",
+      "artist": "Sunmisola Agbebi",
+      "url": "https://www.youtube.com/watch?v=Dak86UT5G_E"
+    },
+    "supportingScriptures": [
+      "Romans 12:18",
+      "Matthew 5:9",
+      "Ephesians 4:2–3"
+    ]
   },
   {
     "day": 28,
@@ -887,13 +1130,22 @@
         "title": "One Thing Remains",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=cKf6UZQEiA0"
-      }
+      },
+      "supportingScriptures": [
+        "2 Timothy 3:15",
+        "Psalm 78:4"
+      ]
     },
     "worship": {
       "title": "Goodness of God",
       "artist": "Bethel Music • Jenn Johnson",
       "url": "https://www.youtube.com/watch?v=n0FBb6hnwTo"
-    }
+    },
+    "supportingScriptures": [
+      "Psalm 145:4",
+      "Deuteronomy 7:9",
+      "2 Timothy 3:14–15"
+    ]
   },
   {
     "day": 29,
@@ -919,13 +1171,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "Psalm 107:1",
+        "Proverbs 3:3–4"
+      ]
     },
     "worship": {
-      "title": "Jireh",
-      "artist": "Elevation Worship & Maverick City",
-      "url": "https://www.youtube.com/watch?v=mC-zw0zCCtg"
-    }
+      "title": "Way Maker",
+      "artist": "Sinach",
+      "url": "https://www.youtube.com/watch?v=QM8jQHE5AAk"
+    },
+    "supportingScriptures": [
+      "Luke 2:52",
+      "Proverbs 3:3–4",
+      "2 Corinthians 9:8"
+    ]
   },
   {
     "day": 30,
@@ -951,13 +1212,22 @@
         "title": "You Make Me Brave",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
-      }
+      },
+      "supportingScriptures": [
+        "Colossians 3:23",
+        "Proverbs 16:3"
+      ]
     },
     "worship": {
-      "title": "He Has Done Great Things",
-      "artist": "John Wilds • Bethel Music",
-      "url": "https://www.youtube.com/watch?v=9QfU7aPbHGA"
-    }
+      "title": "He Did It Again",
+      "artist": "Sinach",
+      "url": "https://www.youtube.com/watch?v=Xu6RM5KkaiM"
+    },
+    "supportingScriptures": [
+      "Colossians 3:23–24",
+      "Proverbs 16:3",
+      "Deuteronomy 8:18"
+    ]
   },
   {
     "day": 31,
@@ -983,13 +1253,22 @@
         "title": "Breaking Through",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
-      }
+      },
+      "supportingScriptures": [
+        "Romans 15:7",
+        "Hebrews 13:2"
+      ]
     },
     "worship": {
       "title": "God of Revival",
       "artist": "Bethel Music • Brian & Jenn Johnson",
       "url": "https://www.youtube.com/watch?v=VFWF9rSAWF8"
-    }
+    },
+    "supportingScriptures": [
+      "Acts 2:42–47",
+      "1 Corinthians 3:6–9",
+      "2 Corinthians 9:10–11"
+    ]
   },
   {
     "day": 32,
@@ -1015,13 +1294,22 @@
         "title": "Never Gonna Stop Singing",
         "artist": "Jesus Culture song • RezKids",
         "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 5:16",
+        "Matthew 28:19"
+      ]
     },
     "worship": {
-      "title": "Raise a Hallelujah",
-      "artist": "Bethel Music • Jonathan & Melissa Helser",
-      "url": "https://www.youtube.com/watch?v=awkO61T6i0k"
-    }
+      "title": "The Name of Jesus",
+      "artist": "Sinach",
+      "url": "https://www.youtube.com/watch?v=PZuxWHUdtLo"
+    },
+    "supportingScriptures": [
+      "Matthew 5:14–16",
+      "1 Peter 3:15–16",
+      "Revelation 3:8"
+    ]
   },
   {
     "day": 33,
@@ -1047,13 +1335,22 @@
         "title": "Deep Cries Out",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=1gFwpOjF-5o"
-      }
+      },
+      "supportingScriptures": [
+        "Luke 10:2",
+        "Galatians 6:9"
+      ]
     },
     "worship": {
       "title": "For the One",
       "artist": "Bethel Music • Jenn Johnson",
       "url": "https://www.youtube.com/watch?v=2Y1ROPUdUNU"
-    }
+    },
+    "supportingScriptures": [
+      "Luke 10:2",
+      "John 4:35–38",
+      "Romans 1:16"
+    ]
   },
   {
     "day": 34,
@@ -1079,13 +1376,22 @@
         "title": "You Are Good",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=433rOj7777k"
-      }
+      },
+      "supportingScriptures": [
+        "Jeremiah 29:7",
+        "Psalm 122:6"
+      ]
     },
     "worship": {
       "title": "Osaniide Kitibwa Kyo",
       "artist": "Phaneroo Choir",
       "url": "https://www.youtube.com/watch?v=8_rZ4soFcNw"
-    }
+    },
+    "supportingScriptures": [
+      "Jeremiah 29:7",
+      "Proverbs 29:2",
+      "Psalm 72:12–14"
+    ]
   },
   {
     "day": 35,
@@ -1111,13 +1417,22 @@
         "title": "Never Gonna Stop Singing",
         "artist": "Jesus Culture song • RezKids",
         "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 28:19",
+        "Psalm 67:3–4"
+      ]
     },
     "worship": {
       "title": "Holy Forever",
       "artist": "Bethel Music • Jenn Johnson & CeCe Winans",
       "url": "https://www.youtube.com/watch?v=VhdAZ2aQtBk"
-    }
+    },
+    "supportingScriptures": [
+      "Matthew 28:18–20",
+      "Psalm 67:1–7",
+      "Revelation 7:9–10"
+    ]
   },
   {
     "day": 36,
@@ -1143,13 +1458,22 @@
         "title": "You Make Me Brave",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=H8F3I05ZXW0"
-      }
+      },
+      "supportingScriptures": [
+        "Genesis 2:15",
+        "Matthew 5:16"
+      ]
     },
     "worship": {
       "title": "We Will Not Be Shaken",
       "artist": "Bethel Music • Brian Johnson",
       "url": "https://www.youtube.com/watch?v=2ykLMilX1CU"
-    }
+    },
+    "supportingScriptures": [
+      "Romans 8:29",
+      "2 Corinthians 5:17",
+      "Matthew 5:16"
+    ]
   },
   {
     "day": 37,
@@ -1175,13 +1499,22 @@
         "title": "Breaking Through",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=KFtTDYUua_0"
-      }
+      },
+      "supportingScriptures": [
+        "2 Timothy 1:7",
+        "John 14:26"
+      ]
     },
     "worship": {
-      "title": "Spirit Move",
-      "artist": "Bethel Music • Kalley Heiligenthal",
-      "url": "https://www.youtube.com/watch?v=K-wvSGOJA_c"
-    }
+      "title": "The Advantage",
+      "artist": "Dunsin Oyekan",
+      "url": "https://www.youtube.com/watch?v=p4Aa94e6O1o"
+    },
+    "supportingScriptures": [
+      "Luke 24:49",
+      "John 14:26",
+      "1 Corinthians 2:4–5"
+    ]
   },
   {
     "day": 38,
@@ -1207,13 +1540,22 @@
         "title": "Chasing You",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=0JPiaRiyPuk"
-      }
+      },
+      "supportingScriptures": [
+        "Matthew 5:14–16",
+        "Philippians 2:15"
+      ]
     },
     "worship": {
       "title": "Worthy",
       "artist": "Elevation Worship",
       "url": "https://www.youtube.com/watch?v=Ak5WTb-mgeA"
-    }
+    },
+    "supportingScriptures": [
+      "Philippians 2:14–16",
+      "1 John 1:5–7",
+      "Matthew 5:14–16"
+    ]
   },
   {
     "day": 39,
@@ -1239,13 +1581,22 @@
         "title": "Freedom",
         "artist": "Bethel Music Kids",
         "url": "https://www.youtube.com/watch?v=IrgViuuyYAQ"
-      }
+      },
+      "supportingScriptures": [
+        "Romans 8:39",
+        "1 John 4:19"
+      ]
     },
     "worship": {
-      "title": "See a Victory",
-      "artist": "Elevation Worship",
-      "url": "https://www.youtube.com/watch?v=YNd-PbVhnvA"
-    }
+      "title": "We Prevail",
+      "artist": "Sinach ft. Maranda Curtis",
+      "url": "https://www.youtube.com/watch?v=T2_La7ZVGK8"
+    },
+    "supportingScriptures": [
+      "Romans 8:38–39",
+      "1 John 4:18–19",
+      "Galatians 5:6"
+    ]
   },
   {
     "day": 40,
@@ -1271,12 +1622,21 @@
         "title": "Never Gonna Stop Singing",
         "artist": "Jesus Culture song • RezKids",
         "url": "https://www.youtube.com/watch?v=pU6iA73PEoo"
-      }
+      },
+      "supportingScriptures": [
+        "Hebrews 2:10",
+        "Psalm 119:105"
+      ]
     },
     "worship": {
       "title": "Is He Worthy",
       "artist": "Jesus Image",
       "url": "https://www.youtube.com/watch?v=3QTjA3uUVXM"
-    }
+    },
+    "supportingScriptures": [
+      "Hebrews 2:10",
+      "Matthew 5:16",
+      "Ephesians 3:20–21"
+    ]
   }
 ]
